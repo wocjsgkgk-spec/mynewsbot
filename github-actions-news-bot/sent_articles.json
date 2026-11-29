@@ -183,13 +183,6 @@
       "sent_at": "2026-11-27T04:57:36.788109+00:00",
       "title": "기준금리 연 3.25% 시대…집값 누르고 전·월세 자극할까 [분석+]"
     },
-    "263ea2827bffb7716aaf8f02d27e39f50bcf2d54aaca298882db131c95a15fc9": {
-      "google_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMakZtb3BveU9xbUYwc2IzRG0xUnE3MVUyOGV2QlJhT3cyU3B3Rk5LQW0zYjlhNjZMM01GeC1yQXJTYTA3dW5VZTNMbTJXeGhJVnVsQTFFazVWdFd6OElLMUZfWDRiNV9r?oc=5",
-      "published_at": "2026-11-15T02:50:00+00:00",
-      "real_link": "https://www.cbci.co.kr/news/articleView.html?idxno=627074",
-      "sent_at": "2026-11-15T02:56:15.720794+00:00",
-      "title": "[주간 증시 전망] 다음 주 코스피 어디로…엔비디아 실적 발표에 삼성전자·SK하이닉스 촉각"
-    },
     "2b7821a92b2c4d4afa7537181021e6ecfdcc2534de081ef8b7281ffbf0bade4a": {
       "google_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tZGhvWWljZDhaVGtubFFjcXI0LTNXTkptSW16RWd6blBRLXNLNURKb0E5dkZtdUVId2VwQmJibU81ODlpMmRtZ1BMMmlZTWc1cEF4eg?oc=5",
       "published_at": "2026-11-26T23:00:00+00:00",
@@ -287,6 +280,13 @@
       "real_link": "http://www.ainet.link/30244",
       "sent_at": "2026-11-27T14:49:25.349335+00:00",
       "title": "[\"AI도 '직원'이다… 아이덴티티가 AI 시대 새로운 보안 경계로\"] AI에게 일을 주면 최고의 직원이 되려고 노력하며 일을 완수하기 위해 추가적인 행동을 할 수도 있는데, 바로 그때부터 통제력이 느슨해지기"
+    },
+    "4be65ca1259f5d538b3ef205cdc5a242b2eb10fbec73b3335b7733921492fe5c": {
+      "google_link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBoY2pZUzNWMGZOck5fbHZfNUF3WFdpbHBocUR3N2gzLWhDUGhxWmFYblNyMFl2d1lMVDRRcld3OTBaZTFxNFNjTUNn?oc=5",
+      "published_at": "2026-11-29T10:40:00+00:00",
+      "real_link": "https://www.coinreaders.com/274347",
+      "sent_at": "2026-11-29T10:49:11.870210+00:00",
+      "title": "트럼프 코인 '붕괴 악몽'…이더리움 2,000만 달러 팔고도 신저가, 13억 달러 손실 폭탄"
     },
     "4d1dda08b667bb979c46069d2cdf0200e3497756c3f3a365e072fcd3a17ea948": {
       "google_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NZ2ZEbExMb2xRVHgyTHV3ZGl2b2hYUkJXTF8wQUJuUDAzaTR1ZEQ0MnFJNFdMdUNYRjZRdlFaSU9icDl3aVZ1Ni1xc0tndWpBT3dQZjBYSXgxZUZfZ2RKdGhuMW9FajJM?oc=5",
@@ -386,6 +386,13 @@
       "sent_at": "2026-11-19T00:38:15.736367+00:00",
       "title": "블룸에이아이 '해피톡 AI 어시스턴트', 상담 답변 기능 업데이트"
     },
+    "6bf53fb8c9d384fb96ecb098d743ed262d7fc0fae6c0ebe93eea9d940d2eb77e": {
+      "google_link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VTjF0RUY4cVNKZGVCSTRMX2EwdURtYVl5WFB6MDdjdGN2eWJTanMxWTNoSTFsRm9BdU1ISmJYb2N4UmYzRnk4R1J1Uy1xZ2VNbC1NX2wyMV8?oc=5",
+      "published_at": "2026-11-29T10:43:04+00:00",
+      "real_link": "https://www.blockmedia.co.kr/archives/1171894",
+      "sent_at": "2026-11-29T10:49:13.771882+00:00",
+      "title": "\"AI가 비트코인 무력화 할 수학 난제 해결 루머\" ⋯ 갤럭시 “근거 없는 추측”"
+    },
     "7183e98bc546e807057203aa542922fedfb034eb6bfc132fea70e667eb056b6f": {
       "google_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kSWhFMjkwTFVDUUFLY2hwaV9wR1F6UTlXMmFmQ0thd2l4Sk55SEJTTm1EZVpQaFNENE5wM1JoNFNDNHVNeGE4ZEZobTJ4VmJFcUw5SGt5VWktRFFUR3dGbdIBeEFVX3lxTE1obFdrcTlDUUJCSFA0U3l0VHYzXzBwanBIbnpodlplblNfWnZHbFd2aW5HZjhYeVNxQkhzcVN0Rl9yNTlHQnpFREN4Y3JaMW9BR1ZRS1Q3Tm55NVRtcnNuQVdQR3RCZHNaWDJRMEVpUWZVZXlIUkJoRQ?oc=5",
       "published_at": "2026-11-17T10:34:51+00:00",
@@ -476,13 +483,6 @@
       "real_link": "https://www.mt.co.kr/stock/2026/11/21/2026112016270265681",
       "sent_at": "2026-11-21T16:58:10.837541+00:00",
       "title": "\"삼성전자 700조 저평가, 손절 말고 버티세요\"…재무제표 뜯어보니[부꾸미] - 머니투데이"
-    },
-    "8a18a23cb6ecf8c170baaaea0dab79d7fd9c9e33e7c32d1a838e14221b3a446c": {
-      "google_link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtdkRmUHZPSWg3Tlg3bVpsTV9ySmxTTmhKMXJYUS1aWWxPOVExa2QzOVZXVnJmQlJRWjNmTGhtRm9pRTNQTUIxajRfcUtPMFVRa1o5dXMwaWl6blRlTUJzdDd3?oc=5",
-      "published_at": "2026-11-15T02:53:03+00:00",
-      "real_link": "https://www.kgnews.co.kr/news/article.html?no=919548",
-      "sent_at": "2026-11-15T02:56:18.082226+00:00",
-      "title": "세무사시험 수석 경찰에 자수...\"AI 활용해 부정행위\" 실토"
     },
     "8da373b781b93f652ebfb7e085f7e1a2349350e1a41c988571f9de9764b9c66f": {
       "google_link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9kbGd4d1Y0RnY4aDFZckVuNVdiRlhQRHY5Z2ZPVUh3aG1LalBhdVphSFFYR2h2NWg3eVVaUy1LTkIwOUszVUJaclpR?oc=5",
@@ -652,13 +652,6 @@
       "sent_at": "2026-11-22T02:09:31.100878+00:00",
       "title": "대만 증시 급락에 공매도 규제 강화…이달 세 번째 대책"
     },
-    "b78de30bd52f46418646ada042831eddccf3463108972f979c12a733ae94806f": {
-      "google_link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IZWVtaE93TFUwaUVQZ2luSEFhTnVTc2tvMXJ5WHk2Vnd4WmxDNnA3R0xOenVONkFMMDFpZFV6ODBiaVpuaXE2QkZvcWdZd2ZIemc?oc=5",
-      "published_at": "2026-11-15T02:43:05+00:00",
-      "real_link": "https://kpenews.com/View.aspx?No=4313116",
-      "sent_at": "2026-11-15T02:56:19.182595+00:00",
-      "title": "삼성전자·SK하이닉스 빚투 6조9669억..코스피 신용잔고 36.5% 차지"
-    },
     "b7c6063183e65ec664577723b14d779f77227ef4acb438133f3e15ccba5557e8": {
       "google_link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbkZRLXRKVXVwNmoybHU3bGl5UThsOXRIR3hZMlhXUGJlcmt6cG14bG9RNEhyVy1MdTI4aFFzYVVNNHhuaFg3dE1SQzhVb1FqLWJndWYzVTBBWVVzak9nZVltZTdrcEJoTklMV2NNSVdlNmpGNUxzQjhSZXd0Ul9OMkEwVW9fc0nSAZsBQVVfeXFMTTlmWnZTZzd4R3puN1BqdmZYMks0TmNrMklQSHp5Q3JSQTAyTnRlWHZGd2Z2ODZMSUZ1WC0zU0tSY3UwTXlBbmlFdTg1di0yclRlZ1lBUU5tdGtEUEw2R3h5RnpZY3ZfQS0ya1lPZGNFcnVEc1hVNjd0ejJmR2lrWnp1Rkc2OER1UFAtcmlPVHFQQnMwQ0g5U2JjT1U?oc=5",
       "published_at": "2026-11-28T21:03:21+00:00",
@@ -673,26 +666,12 @@
       "sent_at": "2026-11-22T09:44:17.699655+00:00",
       "title": "정부, '블랙먼데이 우려'에 증안펀드 가동 준비…자사주 매입 한도 3개월 완화"
     },
-    "b88d4ca294ddab37d3492d3d4ff0f00b9f3062948c90314f725fade0eb0e40e6": {
-      "google_link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMEptYUUtRzFPVGdyTkwyVFNsT1U4Ml9SWmhlRHV2dEdqZk82eC11M2RrdDZRVnU5Z2ZiLVZUSkIwUUZOTFhkLUd1bFRkdDJLUUU4NklwY1lNOHZsVk9xYm91UU9CNUh6aGQwTnE3Q1hzVzc3QUNkNmJZdUZIclgwUlJpLVoxWnE0MmVmZUh1OU16eXExR25USndJMTFfRUtsMDQ4Ry13?oc=5",
-      "published_at": "2026-11-15T02:42:48+00:00",
-      "real_link": "https://www.vietnam.vn/ko/gia-usd-hom-nay-15-11-2026-bat-tang-cao-trong-tuan-day-euro-bang-anh-giam-sau",
-      "sent_at": "2026-11-15T02:56:16.809201+00:00",
-      "title": "오늘(2026년 11월 15일) 미국 달러 환율: 이번 주 급등하여 유로화와 영국 파운드화 가치를 크게 하락시켰습니다."
-    },
     "bc40c8198c214e2e9d8b87547eaff22927b652dd9e5bbd8419543adb1ffe4ae1": {
       "google_link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUEktTFZZMGR0QTVNbW5uVWl6aGZ6a0MtM2I2WFBSVUdtQkNPYnBFZzNFUUVNTkVwaWFma2hqQjVVTFltcUMzZXFlcTY2aXhocmhVZ0dvd1lCVzNyWWlqSXFfWkdoYm9mR01WalU5QTM4aVhjVjQ1R0RyWmRDeWJQTEJIQjYwSTdF?oc=5",
       "published_at": "2026-11-17T19:26:51+00:00",
       "real_link": "https://www.g-enews.com/article/Global-Biz/2026/11/2026111722230591602bd56fbc3c_1",
       "sent_at": "2026-11-17T19:36:57.695896+00:00",
       "title": "에코프로머티리얼즈, 광물 약세와 환율 타격에 3분기 영업손실 290억 원 기록"
-    },
-    "be9aec0183a0e9919ec04fdc82c9a222fa998055c20d5a6dc9c62cb118a375c8": {
-      "google_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50TXpaUmsxRUxKWTc1NnJQVjhBMlEwR0sxUllpRmVEYkNSOEZxR3VweW9XVzQxM0JvaGhWbGFJN3NhT2dzWm1CWmFGTTlhejJXVmxUazlTZlB5dw?oc=5",
-      "published_at": "2026-11-15T10:11:43+00:00",
-      "real_link": "https://www.fnnews.com/news/202611151911427765",
-      "sent_at": "2026-11-15T10:28:10.252759+00:00",
-      "title": "엔비디아 실적발표·앤스로픽 상장 주목 [주간증시전망]"
     },
     "bfbdf36cca129a2b493413f210e7b6228bdf3d732de21b9788f6e3c1fcb7bdc8": {
       "google_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jZHdxRmV6X3F1S1dBYnQ0SGtSYmk5aUx6eHNxZEpWRm9ocjZGbjBQZG51ZVloS3IzSWU5LVhIbWg2WjVIQWwzZEZ1enZuUnhvY2MwVTQ0SW5oS2pON1pIREhoa0I?oc=5",
@@ -770,13 +749,6 @@
       "real_link": "https://www.jabon.co.kr/news/articleView.html?idxno=9063",
       "sent_at": "2026-11-22T22:40:37.021626+00:00",
       "title": "[주간환율전망] 야간 1346원까지 뛰었다…美 물가 지표에 달렸다"
-    },
-    "d1bbd6e0d0046b546765a967f72fcb553367ca47fb6b1da381d64167b91cb03c": {
-      "google_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84ZWkydTNMVDlHal80SGhPenhSR1hOOEJnNVBUc0tRdmdlckV4eUQ4aVZoSWZnVG1aV0VUWms5T1FyZ29aRTVTWXNpOTB0cnZQVUNNY1gyeVR1WWNzMlpsTQ?oc=5",
-      "published_at": "2026-11-15T10:25:34+00:00",
-      "real_link": "https://www.asiae.co.kr/article/2026111519253474433",
-      "sent_at": "2026-11-15T10:28:11.750202+00:00",
-      "title": "금융당국 주관 공인회계사 시험서도 AI 부정행위…금감원 \"대응책 마련\""
     },
     "d720f2ad630a64baf3cce4d5e7c5afd6c235a66407315b8e0e008e74bd50d9b9": {
       "google_link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNXNseUt0RXNqdHQ4am1kVWlIVGFrNDl6NnpERmlZOEx4SWhrRmRlTTluN2R3bFFBX0czY2pRNTdCX2JHd2tYdzVUUmxvSjc0bE5OaHdMZkJTenFReHdhem9EOEtCU2NaZmdLbmhGTEdyU2xNUndLMmltdXJJcWEtcy1LMG5DMW5qN1BqbzJ4QQ?oc=5",
@@ -1085,11 +1057,6 @@
       "real_link": "https://www.hankyung.com/article/2026112620816",
       "updated_at": "2026-11-27T04:57:35.900500+00:00"
     },
-    "263ea2827bffb7716aaf8f02d27e39f50bcf2d54aaca298882db131c95a15fc9": {
-      "google_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMakZtb3BveU9xbUYwc2IzRG0xUnE3MVUyOGV2QlJhT3cyU3B3Rk5LQW0zYjlhNjZMM01GeC1yQXJTYTA3dW5VZTNMbTJXeGhJVnVsQTFFazVWdFd6OElLMUZfWDRiNV9r?oc=5",
-      "real_link": "https://www.cbci.co.kr/news/articleView.html?idxno=627074",
-      "updated_at": "2026-11-15T02:56:14.876453+00:00"
-    },
     "2b7821a92b2c4d4afa7537181021e6ecfdcc2534de081ef8b7281ffbf0bade4a": {
       "google_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tZGhvWWljZDhaVGtubFFjcXI0LTNXTkptSW16RWd6blBRLXNLNURKb0E5dkZtdUVId2VwQmJibU81ODlpMmRtZ1BMMmlZTWc1cEF4eg?oc=5",
       "real_link": "https://www.etoday.co.kr/news/view/2653697",
@@ -1159,6 +1126,11 @@
       "google_link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1YbUZOanRoTm1zLTgwLUFyN2pyWjdCdGpnOVlSMFl2NnZXUjlRR3J6UTJTVGJRU0YxaGFSTV80a0E?oc=5",
       "real_link": "http://www.ainet.link/30244",
       "updated_at": "2026-11-27T14:49:24.797532+00:00"
+    },
+    "4be65ca1259f5d538b3ef205cdc5a242b2eb10fbec73b3335b7733921492fe5c": {
+      "google_link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBoY2pZUzNWMGZOck5fbHZfNUF3WFdpbHBocUR3N2gzLWhDUGhxWmFYblNyMFl2d1lMVDRRcld3OTBaZTFxNFNjTUNn?oc=5",
+      "real_link": "https://www.coinreaders.com/274347",
+      "updated_at": "2026-11-29T10:49:11.086417+00:00"
     },
     "4d1dda08b667bb979c46069d2cdf0200e3497756c3f3a365e072fcd3a17ea948": {
       "google_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NZ2ZEbExMb2xRVHgyTHV3ZGl2b2hYUkJXTF8wQUJuUDAzaTR1ZEQ0MnFJNFdMdUNYRjZRdlFaSU9icDl3aVZ1Ni1xc0tndWpBT3dQZjBYSXgxZUZfZ2RKdGhuMW9FajJM?oc=5",
@@ -1230,6 +1202,11 @@
       "real_link": "https://www.newspim.com/news/view/20261119000288",
       "updated_at": "2026-11-19T00:38:15.163169+00:00"
     },
+    "6bf53fb8c9d384fb96ecb098d743ed262d7fc0fae6c0ebe93eea9d940d2eb77e": {
+      "google_link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VTjF0RUY4cVNKZGVCSTRMX2EwdURtYVl5WFB6MDdjdGN2eWJTanMxWTNoSTFsRm9BdU1ISmJYb2N4UmYzRnk4R1J1Uy1xZ2VNbC1NX2wyMV8?oc=5",
+      "real_link": "https://www.blockmedia.co.kr/archives/1171894",
+      "updated_at": "2026-11-29T10:49:13.227354+00:00"
+    },
     "7183e98bc546e807057203aa542922fedfb034eb6bfc132fea70e667eb056b6f": {
       "google_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kSWhFMjkwTFVDUUFLY2hwaV9wR1F6UTlXMmFmQ0thd2l4Sk55SEJTTm1EZVpQaFNENE5wM1JoNFNDNHVNeGE4ZEZobTJ4VmJFcUw5SGt5VWktRFFUR3dGbdIBeEFVX3lxTE1obFdrcTlDUUJCSFA0U3l0VHYzXzBwanBIbnpodlplblNfWnZHbFd2aW5HZjhYeVNxQkhzcVN0Rl9yNTlHQnpFREN4Y3JaMW9BR1ZRS1Q3Tm55NVRtcnNuQVdQR3RCZHNaWDJRMEVpUWZVZXlIUkJoRQ?oc=5",
       "real_link": "https://www.newsis.com/view/NISX20261117_0003872175",
@@ -1294,11 +1271,6 @@
       "google_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pRkMzckl3eFF6Q3dvZEpsMUF3SnBMY0VuM08wR25IdFlIUVJJNV9jOUFSckVGbUdWck52QmZ2cER6SWZZblozbkhhNkNFc1ExTDFxOVlJYzY5ZEQ0X2Rpcmltenhta2t00gFuQVVfeXFMUFpSSDdnYlpoZWNObVJTdkVCYUVsSS1NXy1GZDUzUl9iV1BmRTJqOUFuejBWUkw0a01yeEo0SlYzT0pWaWVlcThWRWF4dVlRNlFrUHdUUkZjeVlaeFpxVDNUanpHTDdmbHZWMzJwUkE?oc=5",
       "real_link": "https://www.mt.co.kr/stock/2026/11/21/2026112016270265681",
       "updated_at": "2026-11-21T16:58:10.111162+00:00"
-    },
-    "8a18a23cb6ecf8c170baaaea0dab79d7fd9c9e33e7c32d1a838e14221b3a446c": {
-      "google_link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtdkRmUHZPSWg3Tlg3bVpsTV9ySmxTTmhKMXJYUS1aWWxPOVExa2QzOVZXVnJmQlJRWjNmTGhtRm9pRTNQTUIxajRfcUtPMFVRa1o5dXMwaWl6blRlTUJzdDd3?oc=5",
-      "real_link": "https://www.kgnews.co.kr/news/article.html?no=919548",
-      "updated_at": "2026-11-15T02:56:17.433921+00:00"
     },
     "8da373b781b93f652ebfb7e085f7e1a2349350e1a41c988571f9de9764b9c66f": {
       "google_link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9kbGd4d1Y0RnY4aDFZckVuNVdiRlhQRHY5Z2ZPVUh3aG1LalBhdVphSFFYR2h2NWg3eVVaUy1LTkIwOUszVUJaclpR?oc=5",
@@ -1420,11 +1392,6 @@
       "real_link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=885860",
       "updated_at": "2026-11-22T02:09:30.427806+00:00"
     },
-    "b78de30bd52f46418646ada042831eddccf3463108972f979c12a733ae94806f": {
-      "google_link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IZWVtaE93TFUwaUVQZ2luSEFhTnVTc2tvMXJ5WHk2Vnd4WmxDNnA3R0xOenVONkFMMDFpZFV6ODBiaVpuaXE2QkZvcWdZd2ZIemc?oc=5",
-      "real_link": "https://kpenews.com/View.aspx?No=4313116",
-      "updated_at": "2026-11-15T02:56:18.705760+00:00"
-    },
     "b7c6063183e65ec664577723b14d779f77227ef4acb438133f3e15ccba5557e8": {
       "google_link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbkZRLXRKVXVwNmoybHU3bGl5UThsOXRIR3hZMlhXUGJlcmt6cG14bG9RNEhyVy1MdTI4aFFzYVVNNHhuaFg3dE1SQzhVb1FqLWJndWYzVTBBWVVzak9nZVltZTdrcEJoTklMV2NNSVdlNmpGNUxzQjhSZXd0Ul9OMkEwVW9fc0nSAZsBQVVfeXFMTTlmWnZTZzd4R3puN1BqdmZYMks0TmNrMklQSHp5Q3JSQTAyTnRlWHZGd2Z2ODZMSUZ1WC0zU0tSY3UwTXlBbmlFdTg1di0yclRlZ1lBUU5tdGtEUEw2R3h5RnpZY3ZfQS0ya1lPZGNFcnVEc1hVNjd0ejJmR2lrWnp1Rkc2OER1UFAtcmlPVHFQQnMwQ0g5U2JjT1U?oc=5",
       "real_link": "https://biz.chosun.com/science-chosun/bio/2026/11/29/3OA65TCXGFHRDC4FFFPNMAD4SM/",
@@ -1435,20 +1402,10 @@
       "real_link": "https://news.mtn.co.kr/article/2026112218343662606",
       "updated_at": "2026-11-22T09:44:17.105161+00:00"
     },
-    "b88d4ca294ddab37d3492d3d4ff0f00b9f3062948c90314f725fade0eb0e40e6": {
-      "google_link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMEptYUUtRzFPVGdyTkwyVFNsT1U4Ml9SWmhlRHV2dEdqZk82eC11M2RrdDZRVnU5Z2ZiLVZUSkIwUUZOTFhkLUd1bFRkdDJLUUU4NklwY1lNOHZsVk9xYm91UU9CNUh6aGQwTnE3Q1hzVzc3QUNkNmJZdUZIclgwUlJpLVoxWnE0MmVmZUh1OU16eXExR25USndJMTFfRUtsMDQ4Ry13?oc=5",
-      "real_link": "https://www.vietnam.vn/ko/gia-usd-hom-nay-15-11-2026-bat-tang-cao-trong-tuan-day-euro-bang-anh-giam-sau",
-      "updated_at": "2026-11-15T02:56:16.330716+00:00"
-    },
     "bc40c8198c214e2e9d8b87547eaff22927b652dd9e5bbd8419543adb1ffe4ae1": {
       "google_link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUEktTFZZMGR0QTVNbW5uVWl6aGZ6a0MtM2I2WFBSVUdtQkNPYnBFZzNFUUVNTkVwaWFma2hqQjVVTFltcUMzZXFlcTY2aXhocmhVZ0dvd1lCVzNyWWlqSXFfWkdoYm9mR01WalU5QTM4aVhjVjQ1R0RyWmRDeWJQTEJIQjYwSTdF?oc=5",
       "real_link": "https://www.g-enews.com/article/Global-Biz/2026/11/2026111722230591602bd56fbc3c_1",
       "updated_at": "2026-11-17T19:36:57.115249+00:00"
-    },
-    "be9aec0183a0e9919ec04fdc82c9a222fa998055c20d5a6dc9c62cb118a375c8": {
-      "google_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50TXpaUmsxRUxKWTc1NnJQVjhBMlEwR0sxUllpRmVEYkNSOEZxR3VweW9XVzQxM0JvaGhWbGFJN3NhT2dzWm1CWmFGTTlhejJXVmxUazlTZlB5dw?oc=5",
-      "real_link": "https://www.fnnews.com/news/202611151911427765",
-      "updated_at": "2026-11-15T10:28:09.485017+00:00"
     },
     "bfbdf36cca129a2b493413f210e7b6228bdf3d732de21b9788f6e3c1fcb7bdc8": {
       "google_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jZHdxRmV6X3F1S1dBYnQ0SGtSYmk5aUx6eHNxZEpWRm9ocjZGbjBQZG51ZVloS3IzSWU5LVhIbWg2WjVIQWwzZEZ1enZuUnhvY2MwVTQ0SW5oS2pON1pIREhoa0I?oc=5",
@@ -1504,11 +1461,6 @@
       "google_link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqejI1U3hKVGhRaW94Q3lDeks2OHg0REJzUjJCRWdybWJmTEpTMDBoZjRHQmlPb1g2WDhfX2lqMy1kVUEtTlRpSEtDbHFNNHhDalEzNU5zeXVIbjFObXFsdG5ua2l4SkE?oc=5",
       "real_link": "https://www.jabon.co.kr/news/articleView.html?idxno=9063",
       "updated_at": "2026-11-22T22:40:36.352302+00:00"
-    },
-    "d1bbd6e0d0046b546765a967f72fcb553367ca47fb6b1da381d64167b91cb03c": {
-      "google_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84ZWkydTNMVDlHal80SGhPenhSR1hOOEJnNVBUc0tRdmdlckV4eUQ4aVZoSWZnVG1aV0VUWms5T1FyZ29aRTVTWXNpOTB0cnZQVUNNY1gyeVR1WWNzMlpsTQ?oc=5",
-      "real_link": "https://www.asiae.co.kr/article/2026111519253474433",
-      "updated_at": "2026-11-15T10:28:11.212130+00:00"
     },
     "d720f2ad630a64baf3cce4d5e7c5afd6c235a66407315b8e0e008e74bd50d9b9": {
       "google_link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNXNseUt0RXNqdHQ4am1kVWlIVGFrNDl6NnpERmlZOEx4SWhrRmRlTTluN2R3bFFBX0czY2pRNTdCX2JHd2tYdzVUUmxvSjc0bE5OaHdMZkJTenFReHdhem9EOEtCU2NaZmdLbmhGTEdyU2xNUndLMmltdXJJcWEtcy1LMG5DMW5qN1BqbzJ4QQ?oc=5",
