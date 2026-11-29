@@ -1,13 +1,6 @@
 {
   "failed": {},
   "sent": {
-    "0001f03ba12e8f00767685c91706fd0e54f4b811a519a8236fd2aa6454cfcd90": {
-      "google_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4WFVXN2RsUnJvYUEtWEhsdnJ1enoyZUVMeUlkYXZ5LWdTY0I0NFNMdHl2YlZjTkVvalhhbjhMdzhCUXRqclIxTUkyVW9rVDZzUENURnVLanNkN2JC?oc=5",
-      "published_at": "2026-11-14T23:11:00+00:00",
-      "real_link": "https://www.newspim.com/news/view/20261115000008",
-      "sent_at": "2026-11-14T23:25:20.189911+00:00",
-      "title": "김천 단독주택서 화재 4시간10여분만에 진화...인명피해 없어"
-    },
     "0110cecd6c7d4902797533e9aa34dc96882262f7b8c7c196e02db49929f431a6": {
       "google_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5nbURaeHNuQjVEellCZ01XR1g2Y1ZrZmc2ejlIVVpNdGpNcHg0SEdzMXd2QWc1R0ZNX1ZpcmRXUEFSNWdpQnN0N3hZcFhpc2RqdHlJOERIS1BUYmQ5dGZnR3ZZN19iM0xOVGhwbzJR?oc=5",
       "published_at": "2026-11-27T04:51:38+00:00",
@@ -246,13 +239,6 @@
       "sent_at": "2026-11-17T10:50:48.500324+00:00",
       "title": "비트코인 59,000달러까지 추가 하락 가능성…리플·이더리움도 저항선 돌파 관건"
     },
-    "3b32a4f4afc6604d389b6f0eccb075c9348794adacdf8c5451fc2d7f2a8fe53a": {
-      "google_link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0wSmN5VkExQUFGMWpTcDJJSzY2MUxMWVB0ckhvZmVudFlrMEs0d1pfdmlIaWdaVkFLVm1nSUNfSURyTHdWdzdqcHRn?oc=5",
-      "published_at": "2026-11-14T23:01:40+00:00",
-      "real_link": "https://www.coinreaders.com/270339",
-      "sent_at": "2026-11-14T23:25:24.192912+00:00",
-      "title": "소폰(SOPH) 541억 거래대금 6위…업비트 93% 종목 하락"
-    },
     "3c1492a21893c79edaf001ad0e26cc788224b75d359471e59e3ebe7f933b495e": {
       "google_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtODB4Y3hmcllNbzAtb3Bxamx4WEI2WlpCTnVYcE1NYzctOFBYdG1JMk15TXRQS3dpODRDVUxWTDJVa0JhcWtla0FUa0U5NVpWcnNXVkFOY1A1dw?oc=5",
       "published_at": "2026-11-22T22:27:21+00:00",
@@ -337,13 +323,6 @@
       "sent_at": "2026-11-26T14:17:43.933246+00:00",
       "title": "Rogers Sugar Inc, 2026년 사상 최대 실적에도 4분기 EPS 예상 하회"
     },
-    "598c003ec4d63506999907002b2a2163a6aeaa95991ed68b200c7d1137527602": {
-      "google_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01eDZGMmJwWjBMRXhlaS13Z21KWDlMblVFcVhZWUU0b0FKZ1UwMFhQbjlrWkg3VlNNMmtjaVljWkFTUUhuTXBWUUdaTkE5QlNyMG9OSHFMc1lPQ2J2R3h4VkNUQUt6VHZiZVHSAW5BVV95cUxPaFlRT2NPcFZhakFaa0V0VUYwbllfaFM2THpGamk4LTRQVWUydUhOSjdUaWh2enF0QXlPTmdOQUVYZlk5VldFQXFlSklUSFhQd3l5REJ0MmR5YVI2QVl6OXdudm9VRHR3M1FIdU9PQQ?oc=5",
-      "published_at": "2026-11-14T23:22:34+00:00",
-      "real_link": "http://weekly.chosun.com/news/articleView.html?idxno=57065",
-      "sent_at": "2026-11-14T23:25:22.884307+00:00",
-      "title": "“AI 안경 쓴 거 아냐?”…의심받은 리트 최초 만점자, '수능 생중계' 선언"
-    },
     "5a30f42eab74712040ca6112abb7fd415df4373e0d205ccb6ea59ca3698fa0db": {
       "google_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DUlJpcFg0NGVGdnRidmxkOW1LSTN5MW9nd2hQTTF5ejJ5QlJIcW10MHlpUlV4bFV2OHNFRHoxQkdXSjJVTlNEbGlYUHVEcF9LSHZMaklkdjFLY0pKdzF1aw?oc=5",
       "published_at": "2026-11-18T01:48:34+00:00",
@@ -364,13 +343,6 @@
       "real_link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008857089&plink=RSSLINK&cooper=GSTAND",
       "sent_at": "2026-11-21T09:44:13.203526+00:00",
       "title": "이 대통령, 울산 전통시장 두 곳 방문…\"내년엔 좀 더 좋아질 것\""
-    },
-    "61fff92ec0034dae5235b80ffaa2bded45331d2e26fd70a6ccc6d81aaba5058b": {
-      "google_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yQVBjUjF3ZVFRMVExR3pkWGhqV0RIVkdHVm5JMU15eHNXb2htY01aQ3pGd2VOZnVDZk5PVXIxYjFHNERLWk1iVGJkcjJlM05oajN3SlZjMS04NjFXVnVJaVUxSi1qX0JBRFJDRmxWVzc?oc=5",
-      "published_at": "2026-11-14T23:05:01+00:00",
-      "real_link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4444789",
-      "sent_at": "2026-11-14T23:25:21.602669+00:00",
-      "title": "\"높아도 낮아도 걱정\"…1,330원대 환율 적정 수준은"
     },
     "63c3c56121747f5f624bbe33249740b76491c94e1d6b8021a6ed8bf1346d6799": {
       "google_link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1BdWRMTF9pankzcFBqXy1MQV9SOF8xZVplX3FLMmY3S1dOeDhvYWFWWU45TlpPQS1TQjBzNVNxbElrcm1vZUpXNEN2eUFJZmZ0TERwRUtvcTJ5LXdiWUFXblVKSW8tX0QyNm1McEZvcllPZw?oc=5",
@@ -736,6 +708,13 @@
       "sent_at": "2026-11-25T22:44:38.950984+00:00",
       "title": "JP모건 \"내년 AI 회사채 605조원\"…당장 시험대 오르는 코어위브 대출"
     },
+    "c37eee596aeebadf848566023d2dfdb0e53b84cb85c41d75727219c23f8b0a88": {
+      "google_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hMVFHVzhxMjhpM2FlT0Q1MUtLT2xlUkVDd3Uya3JLYk5DUnlFWkRRenBuOVdoY0ZSWmJCTTZWNjBRaXpqZmNEcVN1MlRJN3NubnNkYjdR?oc=5",
+      "published_at": "2026-11-29T02:11:56+00:00",
+      "real_link": "https://www.joongang.co.kr/article/25482802",
+      "sent_at": "2026-11-29T02:26:05.978404+00:00",
+      "title": "‘폭락장’에 투자자들 촛불 들었다…“공매도 한시 금지하라”"
+    },
     "c3e702b20451a992d025444b2f29b0ac3b3c10fa1985a7263424ddb969536b7d": {
       "google_link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaXNoeEhkY0pmeHFBcHZ3blBhbU9wVDJlVlF4RVZwcmpGTW9fc3hQYV9IZS1EcnpjVFFXalZvczRZa2JwdWR1ZjZPalVoVmxkREdUbFdHSXVXMjB2aE1XOXlrR1lueml3VXJHUUNmS25yaGRsdnFOeE5zd2Jad09qaVlNNEJZQQ?oc=5",
       "published_at": "2026-11-18T09:30:25+00:00",
@@ -876,6 +855,13 @@
       "sent_at": "2026-11-25T13:37:37.222377+00:00",
       "title": "코스피 공매도, 메릴린치 등 7곳에 70%…당국 불법공매도 집중 감시 - 머니투데이"
     },
+    "e3c62d9c8136c968d7de8c8b87521c84991bb4e9fbc6cd067e09dd0d15d2e453": {
+      "google_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBEbGpGX1RIYUptaXVkeEJKX0JYb0U4YnZpTE9zX0RHRVhybVItUEpMakZQOEw3SWs4UFhpTTZVSnp1Y0tuN2tQcEZ4LWtLQQ?oc=5",
+      "published_at": "2026-11-29T02:20:48+00:00",
+      "real_link": "https://www.etnews.com/20261129000058",
+      "sent_at": "2026-11-29T02:26:04.879422+00:00",
+      "title": "[포토] 아디다스코리아, 'ONE TEAM 스페셜 챌린지' 개최"
+    },
     "e486a809222ff0ef37059bc892c8792b27933d14c86db7bdc591bf1ea180d3fa": {
       "google_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXS2NsLS1rNDFOWGlwLURPVGxQR3JjWXEyQ1JYWjE2UWstcG1jX3huRFczZEJDY0xsN09sa0dzTGJlYko4dTJlOGVQU0k1QQ?oc=5",
       "published_at": "2026-11-22T09:40:00+00:00",
@@ -946,6 +932,13 @@
       "sent_at": "2026-11-26T04:29:19.421166+00:00",
       "title": "반도체 호황·물가 부담에…한은, 기준금리 3.25%로 인상"
     },
+    "f59dae225c9ee56fb5549664e19e85bf2f8788bd161f62e525a42e5385f2a943": {
+      "google_link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBYcFV0cVduZ0NQQUdtMklzWWR6ajc2WWJ4RTYweWxHUGJ1R3VIa0ZBUXQ0MEdMOWhpQ0toZC1oY3dyYVVWcm8zUk1B?oc=5",
+      "published_at": "2026-11-29T02:17:04+00:00",
+      "real_link": "https://www.coinreaders.com/274301",
+      "sent_at": "2026-11-29T02:26:03.503021+00:00",
+      "title": "퍼플렉시티 ‘타임머신’, 365일 전 웹 당시 그대로 검색"
+    },
     "fafe4e99e6c0d410a5efa5fe733c8503623fa17795e56d61f968e8bf9a936049": {
       "google_link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16dFFURUVCclBjd3g1TUFuS1c2WnpnaWNpemdxWW9jOW9ma2tGM0hGaVdPbGo3dzhGVTRHVWktbWNnbVVITzNUNzZaclVWMkFfYnhNVEh1OVlGYjByOFpZOVUxcWpZQQ?oc=5",
       "published_at": "2026-11-17T02:06:49+00:00",
@@ -962,11 +955,6 @@
     }
   },
   "url_cache": {
-    "0001f03ba12e8f00767685c91706fd0e54f4b811a519a8236fd2aa6454cfcd90": {
-      "google_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4WFVXN2RsUnJvYUEtWEhsdnJ1enoyZUVMeUlkYXZ5LWdTY0I0NFNMdHl2YlZjTkVvalhhbjhMdzhCUXRqclIxTUkyVW9rVDZzUENURnVLanNkN2JC?oc=5",
-      "real_link": "https://www.newspim.com/news/view/20261115000008",
-      "updated_at": "2026-11-14T23:25:19.518598+00:00"
-    },
     "0110cecd6c7d4902797533e9aa34dc96882262f7b8c7c196e02db49929f431a6": {
       "google_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5nbURaeHNuQjVEellCZ01XR1g2Y1ZrZmc2ejlIVVpNdGpNcHg0SEdzMXd2QWc1R0ZNX1ZpcmRXUEFSNWdpQnN0N3hZcFhpc2RqdHlJOERIS1BUYmQ5dGZnR3ZZN19iM0xOVGhwbzJR?oc=5",
       "real_link": "https://www.gukjenews.com/news/articleView.html?idxno=3765212",
@@ -1137,11 +1125,6 @@
       "real_link": "https://www.coinreaders.com/270993",
       "updated_at": "2026-11-17T10:50:47.907194+00:00"
     },
-    "3b32a4f4afc6604d389b6f0eccb075c9348794adacdf8c5451fc2d7f2a8fe53a": {
-      "google_link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0wSmN5VkExQUFGMWpTcDJJSzY2MUxMWVB0ckhvZmVudFlrMEs0d1pfdmlIaWdaVkFLVm1nSUNfSURyTHdWdzdqcHRn?oc=5",
-      "real_link": "https://www.coinreaders.com/270339",
-      "updated_at": "2026-11-14T23:25:23.505315+00:00"
-    },
     "3c1492a21893c79edaf001ad0e26cc788224b75d359471e59e3ebe7f933b495e": {
       "google_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtODB4Y3hmcllNbzAtb3Bxamx4WEI2WlpCTnVYcE1NYzctOFBYdG1JMk15TXRQS3dpODRDVUxWTDJVa0JhcWtla0FUa0U5NVpWcnNXVkFOY1A1dw?oc=5",
       "real_link": "https://www.hankyung.com/article/2026112328496",
@@ -1202,11 +1185,6 @@
       "real_link": "https://kr.investing.com/news/transcripts/article-93CH-2191388",
       "updated_at": "2026-11-26T14:17:43.247499+00:00"
     },
-    "598c003ec4d63506999907002b2a2163a6aeaa95991ed68b200c7d1137527602": {
-      "google_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01eDZGMmJwWjBMRXhlaS13Z21KWDlMblVFcVhZWUU0b0FKZ1UwMFhQbjlrWkg3VlNNMmtjaVljWkFTUUhuTXBWUUdaTkE5QlNyMG9OSHFMc1lPQ2J2R3h4VkNUQUt6VHZiZVHSAW5BVV95cUxPaFlRT2NPcFZhakFaa0V0VUYwbllfaFM2THpGamk4LTRQVWUydUhOSjdUaWh2enF0QXlPTmdOQUVYZlk5VldFQXFlSklUSFhQd3l5REJ0MmR5YVI2QVl6OXdudm9VRHR3M1FIdU9PQQ?oc=5",
-      "real_link": "http://weekly.chosun.com/news/articleView.html?idxno=57065",
-      "updated_at": "2026-11-14T23:25:22.155747+00:00"
-    },
     "5a30f42eab74712040ca6112abb7fd415df4373e0d205ccb6ea59ca3698fa0db": {
       "google_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DUlJpcFg0NGVGdnRidmxkOW1LSTN5MW9nd2hQTTF5ejJ5QlJIcW10MHlpUlV4bFV2OHNFRHoxQkdXSjJVTlNEbGlYUHVEcF9LSHZMaklkdjFLY0pKdzF1aw?oc=5",
       "real_link": "https://www.ikbc.co.kr/article/view/kbc202611180029",
@@ -1221,11 +1199,6 @@
       "google_link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOR0U4eWQ0M25TajJmMmRuRG9uaGx0TEgzZnRNbVJfM1VTWld6eWZidjlMRXlTUTRRY2pDcFhWTG14Ti16elFxUnIySEpjSHEzR0YwblY2SlZrTDhFcnhjQkVmVVNWNmY1MnRLeGNOLTEwTGtoak1DSmZROXJwX0JnajVORERMc0o2YW1ia1lmRQ?oc=5",
       "real_link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008857089&plink=RSSLINK&cooper=GSTAND",
       "updated_at": "2026-11-21T09:44:12.521347+00:00"
-    },
-    "61fff92ec0034dae5235b80ffaa2bded45331d2e26fd70a6ccc6d81aaba5058b": {
-      "google_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yQVBjUjF3ZVFRMVExR3pkWGhqV0RIVkdHVm5JMU15eHNXb2htY01aQ3pGd2VOZnVDZk5PVXIxYjFHNERLWk1iVGJkcjJlM05oajN3SlZjMS04NjFXVnVJaVUxSi1qX0JBRFJDRmxWVzc?oc=5",
-      "real_link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4444789",
-      "updated_at": "2026-11-14T23:25:20.878210+00:00"
     },
     "63c3c56121747f5f624bbe33249740b76491c94e1d6b8021a6ed8bf1346d6799": {
       "google_link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1BdWRMTF9pankzcFBqXy1MQV9SOF8xZVplX3FLMmY3S1dOeDhvYWFWWU45TlpPQS1TQjBzNVNxbElrcm1vZUpXNEN2eUFJZmZ0TERwRUtvcTJ5LXdiWUFXblVKSW8tX0QyNm1McEZvcllPZw?oc=5",
@@ -1487,6 +1460,11 @@
       "real_link": "https://www.edaily.co.kr/News/Read?newsId=01705606645649656&mediaCodeNo=257",
       "updated_at": "2026-11-25T22:44:38.293684+00:00"
     },
+    "c37eee596aeebadf848566023d2dfdb0e53b84cb85c41d75727219c23f8b0a88": {
+      "google_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hMVFHVzhxMjhpM2FlT0Q1MUtLT2xlUkVDd3Uya3JLYk5DUnlFWkRRenBuOVdoY0ZSWmJCTTZWNjBRaXpqZmNEcVN1MlRJN3NubnNkYjdR?oc=5",
+      "real_link": "https://www.joongang.co.kr/article/25482802",
+      "updated_at": "2026-11-29T02:26:05.512977+00:00"
+    },
     "c3e702b20451a992d025444b2f29b0ac3b3c10fa1985a7263424ddb969536b7d": {
       "google_link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaXNoeEhkY0pmeHFBcHZ3blBhbU9wVDJlVlF4RVZwcmpGTW9fc3hQYV9IZS1EcnpjVFFXalZvczRZa2JwdWR1ZjZPalVoVmxkREdUbFdHSXVXMjB2aE1XOXlrR1lueml3VXJHUUNmS25yaGRsdnFOeE5zd2Jad09qaVlNNEJZQQ?oc=5",
       "real_link": "https://coinmarketcap.com/ko/currencies/ishares-future-ai-tech-etf-derivatives/",
@@ -1587,6 +1565,11 @@
       "real_link": "https://www.mt.co.kr/stock/2026/11/24/2026112415412258218",
       "updated_at": "2026-11-25T13:37:36.387727+00:00"
     },
+    "e3c62d9c8136c968d7de8c8b87521c84991bb4e9fbc6cd067e09dd0d15d2e453": {
+      "google_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBEbGpGX1RIYUptaXVkeEJKX0JYb0U4YnZpTE9zX0RHRVhybVItUEpMakZQOEw3SWs4UFhpTTZVSnp1Y0tuN2tQcEZ4LWtLQQ?oc=5",
+      "real_link": "https://www.etnews.com/20261129000058",
+      "updated_at": "2026-11-29T02:26:04.414348+00:00"
+    },
     "e486a809222ff0ef37059bc892c8792b27933d14c86db7bdc591bf1ea180d3fa": {
       "google_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXS2NsLS1rNDFOWGlwLURPVGxQR3JjWXEyQ1JYWjE2UWstcG1jX3huRFczZEJDY0xsN09sa0dzTGJlYko4dTJlOGVQU0k1QQ?oc=5",
       "real_link": "https://www.etnews.com/20261120000213",
@@ -1636,6 +1619,11 @@
       "google_link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE54ajljWkN1cnExczJNTUtXOFA2YkRnVzBkVHQ0RUNSdmh3M1BDOHFKbFB0WFJseHpHZHREQ29xYTNUOU5lU2FaT0c1cEYxdFRTWFM1ZXV4RGtCdHVJQllrYjRnN2ctSXNfSFBWZFFUTVU1VUFVT2libQ?oc=5",
       "real_link": "https://www.yna.co.kr/view/IPT20261126000004365?section=gallery/index",
       "updated_at": "2026-11-26T04:29:18.647679+00:00"
+    },
+    "f59dae225c9ee56fb5549664e19e85bf2f8788bd161f62e525a42e5385f2a943": {
+      "google_link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBYcFV0cVduZ0NQQUdtMklzWWR6ajc2WWJ4RTYweWxHUGJ1R3VIa0ZBUXQ0MEdMOWhpQ0toZC1oY3dyYVVWcm8zUk1B?oc=5",
+      "real_link": "https://www.coinreaders.com/274301",
+      "updated_at": "2026-11-29T02:26:03.007298+00:00"
     },
     "fafe4e99e6c0d410a5efa5fe733c8503623fa17795e56d61f968e8bf9a936049": {
       "google_link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16dFFURUVCclBjd3g1TUFuS1c2WnpnaWNpemdxWW9jOW9ma2tGM0hGaVdPbGo3dzhGVTRHVWktbWNnbVVITzNUNzZaclVWMkFfYnhNVEh1OVlGYjByOFpZOVUxcWpZQQ?oc=5",
