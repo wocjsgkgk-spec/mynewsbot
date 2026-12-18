@@ -1,6 +1,13 @@
 {
   "failed": {},
   "sent": {
+    "061fac406e1171a103b6110617bbb481f7c76acf9878b441df4eb5f369533965": {
+      "google_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUExIaDRlVEFBaTFKTUxma21va3V4RC1FZzgyempjMWlxR04yTmhEWWlSa2lqYjNZd0tXVTFZd3lYR3dxd1JBa3RrRklNWnlrTmIzUHdDV2p6ZjBkQXM3VDhzaV9ydVg3aDczT0ZLZWx1QzJKN1ZQRUtqdlBYNDZXZQ?oc=5",
+      "published_at": "2026-12-18T18:31:15+00:00",
+      "real_link": "https://www.edaily.co.kr/News/Read?newsId=01154566645680160&mediaCodeNo=257",
+      "sent_at": "2026-12-18T18:49:15.473687+00:00",
+      "title": "[美특징주]메모리·스토리지株, 마이크론 실적 여파에 AI 수요 정점 우려…주가 일제히 약세"
+    },
     "065621f765e2824579e53a5d15593ec3eadd84836336cc67d14a76f119001981": {
       "google_link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NR0txLVUyeGpnZEpfUEl1WmQ0NkpoWWJxaVhiT2dlendoM3FDV1hyRHFxdlpYMHBtcmJTSzVVa19WMnZpNVZRS21rYm9sMTBVM2hScmNydHFWM3JicHJINXBCVEdRNDA?oc=5",
       "published_at": "2026-12-09T05:00:41+00:00",
@@ -176,13 +183,6 @@
       "sent_at": "2026-12-10T08:03:30.550247+00:00",
       "title": "증시 대기자금 늘어도 거래대금·신용잔고는 ‘올해 최저’…관망세 커진 개미"
     },
-    "379574ccbc9cebcf4e017cbf69d6f51093a5acd1c6f2404eb3cf9c6fb31f9139": {
-      "google_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tWkhnSklhams0VU1uVXFIeDhuRTJmQV81Zi1nU2ZRMDJtVkRYTGhud3hNZmt6UnlQYm9Cbmx2WkN3R0xGd1JoNk1Qd3VGOUdBVmZMazF3?oc=5",
-      "published_at": "2026-12-04T16:12:51+00:00",
-      "real_link": "https://www.joongang.co.kr/article/25484826",
-      "sent_at": "2026-12-04T16:22:30.180057+00:00",
-      "title": "건설업계, 원브랜드 전략으로 경기 침체 돌파구 찾는다"
-    },
     "390bab0c768f2b02ca5cf07a8fa0b55b568365d456e975b6b927981ee8820c80": {
       "google_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoODNQRlRxaVdDdmJMaFJDSGZsRHlzRTZlazF0TkZHeDFzQzRueVVjTUlwbUozaWdHcjB1SlFZZTBkS1duOFI5YVpqRWhGN3k5SEp3YlF3aEx2ak5ScC1UUA?oc=5",
       "published_at": "2026-12-17T06:24:10+00:00",
@@ -246,13 +246,6 @@
       "sent_at": "2026-12-17T18:38:38.027966+00:00",
       "title": "韓-페루, 잠수함 공동개발…방산·핵심광물 협력 확대"
     },
-    "5839f57b4d7b567856ad25d44b3549e0a83c613d15f3be69e82834c6b8ad5229": {
-      "google_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NRlVqQlZBTFJjRE9RRlBFWVpWRGJxQVdpNmtUa1c1ZFJYYkRNdFdBV0NMUlptcXJkY284U1ZkUkJ0MmhFWk1zWWlkSnVBSGVGaWRsb3luTEJwVUhOdDduNDlsV2ZmeFNVc1E?oc=5",
-      "published_at": "2026-12-04T16:14:22+00:00",
-      "real_link": "https://www.uijeong.net/etnews/?fn=v&no=39307&cid=21020100",
-      "sent_at": "2026-12-04T16:22:33.708359+00:00",
-      "title": "포천시(시장 백영현), 우리 동네에 방산 정비센터가?... 레이더부터 위성통신 장비까지 포천에서 정비합니다"
-    },
     "59135609aebcdd84dea2778b904920cf512dc51ce17dbe0d3d2cb17e86a0021a": {
       "google_link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80UzVtcHd5emZYS0gtLU5TU0d0SGdUS1A3el9MQTF0dGNsSEZqdTlLVG5aT0dPY1U4OGVUdlRLdXphS0I2MnF2TGJpU19xbE9OSUdPdUlnNHRUbEVLaE5IUDU1MU92WVlMX2w4X0VxNA?oc=5",
       "published_at": "2026-12-17T00:26:08+00:00",
@@ -287,6 +280,13 @@
       "real_link": "https://www.opinionnews.co.kr/news/articleView.html?idxno=148209",
       "sent_at": "2026-12-11T01:27:45.363177+00:00",
       "title": "대우건설, 이온과 모듈러 데이터센터 사업 협력…전력·냉각 기술 고도화"
+    },
+    "6b570b3cf93d96d9f2333cc8fd71a1842ebbd1933adf3dcb31de520a9630b4a5": {
+      "google_link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5wNGRuWDZZQUtsNktMVWR2bklSTVFiMUdGTWZiVkxSX3dZdWNXb0czU3lnV2ZBbmtBN3c4Rm91OUxxLWxQdUNyYVQwQQ?oc=5",
+      "published_at": "2026-12-18T18:35:00+00:00",
+      "real_link": "https://news.jkn.co.kr/post/1177300",
+      "sent_at": "2026-12-18T18:49:17.400830+00:00",
+      "title": "구글, 코딩 특화 AI ‘제미나이 헬륨’ 출시…비용 30% 낮춰"
     },
     "6bf355ecb08c57240edb3856a66e5e53207b81d22901782a87b2559f62b8a304": {
       "google_link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc0R6ZWVHODJPQUdKYTRwMUxGNHI5Z1paV2o2NzZnb0pkeFVIT2p4bWNWSjhPclRsRXh6VVpOOVVFakxkUU4zWU1XakFodFJHNHdPcFBjMDFQeDQwc3BOSUdKeGZhNkxkNHowQ04taF9lQ0JNOThORUpqbVAyYUlaNEZTaU5aRWdKVmNQZ1AtUnhSTmZ0S3dVZ3ppZk1CZXpuVGJSYVhiRWQwMEhiRTdZcG05VDBKSFJOUnY4a3dYVnlkUXNKU1dzag?oc=5",
@@ -343,13 +343,6 @@
       "real_link": "https://marketin.edaily.co.kr/News/ReadE?newsId=04838006645679504",
       "sent_at": "2026-12-17T13:38:56.488597+00:00",
       "title": "유럽중앙은행, 기준금리 0.25%p 인상…연 2.75%"
-    },
-    "8a61d7688d0baccf9f57954efd4e6030418685a50019a6ee7ae886b1eeea457a": {
-      "google_link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVHBrOU9ubWFsc0Z4ZjRiS2FzUUtVc0xLRy1DTnZ3YnJxWnhPMmd3OXhfS2dHakhVY3RTMUV3LS10VEY5d2lsX0R4X1RhbHRNU0w0UXlUSnBpbDd6M1F0T01iV0V1Y1p1ejVEQnNZNGZNb2E0a1NTanBpd19BTFRXSE9mcVdHNXludm9KQ1Rrd2RHMnlRN0dKQm90WEFaLXRqWFBUeFV5bXFHMlpHaTV2WWRROGRjTXFPV1l5ZTQ0aEtVUVh6bFlOZA?oc=5",
-      "published_at": "2026-12-04T16:02:46+00:00",
-      "real_link": "https://www.tikr.com/ko/blog/dimon-says-jpmorgan-can-deploy-capital-at-very-attractive-returns-buybacks-just-fell-to-664-million?",
-      "sent_at": "2026-12-04T16:22:28.615314+00:00",
-      "title": "Dimon Says JPMorgan Can Deploy Capital at “Very Attractive Returns.” Buybacks Just Fell to $664 Million"
     },
     "8dac0252235d26b65539ec7a45a7129da58b44f5b602b2004ccf0c44f092f70c": {
       "google_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yeEJvcTItTVlrX3FaREFYYzQ1aDR1QndBQUxYRWpjek1abnZ3SjliV0FHSUdoanlkakhjR0dROUFHbXRCUXV4a3dfWThlRFJMaVJ3eWwzb1Y2TllPdkJGYw?oc=5",
@@ -731,6 +724,11 @@
     }
   },
   "url_cache": {
+    "061fac406e1171a103b6110617bbb481f7c76acf9878b441df4eb5f369533965": {
+      "google_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUExIaDRlVEFBaTFKTUxma21va3V4RC1FZzgyempjMWlxR04yTmhEWWlSa2lqYjNZd0tXVTFZd3lYR3dxd1JBa3RrRklNWnlrTmIzUHdDV2p6ZjBkQXM3VDhzaV9ydVg3aDczT0ZLZWx1QzJKN1ZQRUtqdlBYNDZXZQ?oc=5",
+      "real_link": "https://www.edaily.co.kr/News/Read?newsId=01154566645680160&mediaCodeNo=257",
+      "updated_at": "2026-12-18T18:49:14.845264+00:00"
+    },
     "065621f765e2824579e53a5d15593ec3eadd84836336cc67d14a76f119001981": {
       "google_link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NR0txLVUyeGpnZEpfUEl1WmQ0NkpoWWJxaVhiT2dlendoM3FDV1hyRHFxdlpYMHBtcmJTSzVVa19WMnZpNVZRS21rYm9sMTBVM2hScmNydHFWM3JicHJINXBCVEdRNDA?oc=5",
       "real_link": "https://www.m-economynews.com/news/article.html?no=74185",
@@ -856,11 +854,6 @@
       "real_link": "https://www.edaily.co.kr/News/Read?newsId=03844166645677208&mediaCodeNo=257",
       "updated_at": "2026-12-10T08:03:29.801982+00:00"
     },
-    "379574ccbc9cebcf4e017cbf69d6f51093a5acd1c6f2404eb3cf9c6fb31f9139": {
-      "google_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tWkhnSklhams0VU1uVXFIeDhuRTJmQV81Zi1nU2ZRMDJtVkRYTGhud3hNZmt6UnlQYm9Cbmx2WkN3R0xGd1JoNk1Qd3VGOUdBVmZMazF3?oc=5",
-      "real_link": "https://www.joongang.co.kr/article/25484826",
-      "updated_at": "2026-12-04T16:22:29.242960+00:00"
-    },
     "390bab0c768f2b02ca5cf07a8fa0b55b568365d456e975b6b927981ee8820c80": {
       "google_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoODNQRlRxaVdDdmJMaFJDSGZsRHlzRTZlazF0TkZHeDFzQzRueVVjTUlwbUozaWdHcjB1SlFZZTBkS1duOFI5YVpqRWhGN3k5SEp3YlF3aEx2ak5ScC1UUA?oc=5",
       "real_link": "https://www.ggeco.co.kr/news/article.html?no=368552",
@@ -906,11 +899,6 @@
       "real_link": "https://www.yonhapnewstv.co.kr/news/AKR20261218033607eSK",
       "updated_at": "2026-12-17T18:38:37.257696+00:00"
     },
-    "5839f57b4d7b567856ad25d44b3549e0a83c613d15f3be69e82834c6b8ad5229": {
-      "google_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NRlVqQlZBTFJjRE9RRlBFWVpWRGJxQVdpNmtUa1c1ZFJYYkRNdFdBV0NMUlptcXJkY284U1ZkUkJ0MmhFWk1zWWlkSnVBSGVGaWRsb3luTEJwVUhOdDduNDlsV2ZmeFNVc1E?oc=5",
-      "real_link": "https://www.uijeong.net/etnews/?fn=v&no=39307&cid=21020100",
-      "updated_at": "2026-12-04T16:22:30.682350+00:00"
-    },
     "59135609aebcdd84dea2778b904920cf512dc51ce17dbe0d3d2cb17e86a0021a": {
       "google_link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80UzVtcHd5emZYS0gtLU5TU0d0SGdUS1A3el9MQTF0dGNsSEZqdTlLVG5aT0dPY1U4OGVUdlRLdXphS0I2MnF2TGJpU19xbE9OSUdPdUlnNHRUbEVLaE5IUDU1MU92WVlMX2w4X0VxNA?oc=5",
       "real_link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307277",
@@ -935,6 +923,11 @@
       "google_link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6Mi1JMW1odk00VEo4Zkd1c2RfVTg5VVZsX0YzeU40WkJpN2VKTGZaa0ZSZVZTTzNZNEItdFlBaEk1M2M2TFhpWkhxS3pLcmZtQlZoZS0zNWlWTHBjTEJuZWZ1ZEVGWFNwR2dqVEd3WVlwdw?oc=5",
       "real_link": "https://www.opinionnews.co.kr/news/articleView.html?idxno=148209",
       "updated_at": "2026-12-11T01:27:44.595705+00:00"
+    },
+    "6b570b3cf93d96d9f2333cc8fd71a1842ebbd1933adf3dcb31de520a9630b4a5": {
+      "google_link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5wNGRuWDZZQUtsNktMVWR2bklSTVFiMUdGTWZiVkxSX3dZdWNXb0czU3lnV2ZBbmtBN3c4Rm91OUxxLWxQdUNyYVQwQQ?oc=5",
+      "real_link": "https://news.jkn.co.kr/post/1177300",
+      "updated_at": "2026-12-18T18:49:16.836212+00:00"
     },
     "6bf355ecb08c57240edb3856a66e5e53207b81d22901782a87b2559f62b8a304": {
       "google_link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc0R6ZWVHODJPQUdKYTRwMUxGNHI5Z1paV2o2NzZnb0pkeFVIT2p4bWNWSjhPclRsRXh6VVpOOVVFakxkUU4zWU1XakFodFJHNHdPcFBjMDFQeDQwc3BOSUdKeGZhNkxkNHowQ04taF9lQ0JNOThORUpqbVAyYUlaNEZTaU5aRWdKVmNQZ1AtUnhSTmZ0S3dVZ3ppZk1CZXpuVGJSYVhiRWQwMEhiRTdZcG05VDBKSFJOUnY4a3dYVnlkUXNKU1dzag?oc=5",
@@ -975,11 +968,6 @@
       "google_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IQ1A3aVBsQ1gzNDh0UXFLb3ZIMjJCMXpWWmNheHM2cTB3TkxFTHhlTlExLXFZc3BkaDk4ZnRkY21idW1HQkhjQmxRUTJxZnYyYllseGtWb1lfVlJMc05DTmlIVlVVX2RHa3lIUDJ1dVgxUzg?oc=5",
       "real_link": "https://marketin.edaily.co.kr/News/ReadE?newsId=04838006645679504",
       "updated_at": "2026-12-17T13:38:55.758725+00:00"
-    },
-    "8a61d7688d0baccf9f57954efd4e6030418685a50019a6ee7ae886b1eeea457a": {
-      "google_link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVHBrOU9ubWFsc0Z4ZjRiS2FzUUtVc0xLRy1DTnZ3YnJxWnhPMmd3OXhfS2dHakhVY3RTMUV3LS10VEY5d2lsX0R4X1RhbHRNU0w0UXlUSnBpbDd6M1F0T01iV0V1Y1p1ejVEQnNZNGZNb2E0a1NTanBpd19BTFRXSE9mcVdHNXludm9KQ1Rrd2RHMnlRN0dKQm90WEFaLXRqWFBUeFV5bXFHMlpHaTV2WWRROGRjTXFPV1l5ZTQ0aEtVUVh6bFlOZA?oc=5",
-      "real_link": "https://www.tikr.com/ko/blog/dimon-says-jpmorgan-can-deploy-capital-at-very-attractive-returns-buybacks-just-fell-to-664-million?",
-      "updated_at": "2026-12-04T16:22:25.314742+00:00"
     },
     "8dac0252235d26b65539ec7a45a7129da58b44f5b602b2004ccf0c44f092f70c": {
       "google_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yeEJvcTItTVlrX3FaREFYYzQ1aDR1QndBQUxYRWpjek1abnZ3SjliV0FHSUdoanlkakhjR0dROUFHbXRCUXV4a3dfWThlRFJMaVJ3eWwzb1Y2TllPdkJGYw?oc=5",
