@@ -134,6 +134,13 @@
       "sent_at": "2026-12-09T18:54:12.856756+00:00",
       "title": "코난테크놀로지 거래량 32.6배…종가 1만5940원"
     },
+    "29d2d9ff2bf521c9a96290b84c594c85a0f2623109cf3ccc9b4aaa391b9d787b": {
+      "google_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03dmtfQi02eVB4M0N4X1YtTTY4NnN6blZlaDNGS1hlbXBIcVRPbWRIbUV2TkY1aV9JOXhuS1hVR0lyVlc3TEZyd1Nmdnh1NkhYX2N0YmZuWlFXel83NU1MeUNIQUt1UWc1bmZIR2xn?oc=5",
+      "published_at": "2026-12-18T13:59:36+00:00",
+      "real_link": "https://www.newstown.co.kr/news/articleView.html?idxno=726168",
+      "sent_at": "2026-12-18T14:02:28.335728+00:00",
+      "title": "순천향대학교, 말타니와 AI 기술 공동 연구 및 의료 AI 사업화 업무협약"
+    },
     "2c9ef7ed889d76aea25515ebe220c70408eb563f735bb91d88ef09cc71593af6": {
       "google_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zTV9sd3FvRmxheV80QVA4ckt1b0NGMEluczR1c3BrRk9tVjh3TXFVZGV1WkYzZXlVbUpzS0lseF9oMlh4RDN4TF91VWlWdGlLLXZRMGpYZktUQUp3bjhDUWZaTzZwS2h0RlE5dA?oc=5",
       "published_at": "2026-12-06T10:52:17+00:00",
@@ -224,13 +231,6 @@
       "real_link": "https://www.joongdo.co.kr/web/view.php?key=20261216010005773",
       "sent_at": "2026-12-16T07:30:40.289986+00:00",
       "title": "올해 7~10월 대전 아파트 매매거래량, 지난해 동기 대비 1.5% 증가"
-    },
-    "4bc1aca2de3dbb690e2475f9aebc20285f25024efef3c64d0b4f4aa368fa4292": {
-      "google_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xS2lwX0E0NGlBMVBWRWl4bnVkeDhCdnRObUlHOG5WT2pWOHRWUWJ2b3QxNjh5OEk4R2xveVBhYUE5Z1BWTnNtb21nanhjYURFcW5XMzh1UlBoQQ?oc=5",
-      "published_at": "2026-12-04T07:27:15+00:00",
-      "real_link": "https://www.fnnews.com/news/202612041625244800",
-      "sent_at": "2026-12-04T07:31:12.591680+00:00",
-      "title": "고객 문의 전에 AI가 먼저 대응…AWS, 상담 기능 고도화"
     },
     "4f622abb727b2aec724609ea03d7a7f928bcaf00608fd44acb769467a3bb1d40": {
       "google_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHUlkwSTMzV2VFdkFXc3VGQXlOaXRndnEwUlVPcTU5dk02ZnJSdW5Mek5uOWNoVmlCeE1HbDV4X0VzSE9tSnU1Y3I4bk13MnRoNW9QemdSUFNYNU1h?oc=5",
@@ -371,13 +371,6 @@
       "real_link": "https://ko.martincid.com/technology-ko/tech-ai-ko/%EA%B5%AC%EA%B8%80-%EB%94%A5%EB%A7%88%EC%9D%B8%EB%93%9C-%EC%B0%BD%EC%97%85%EC%9E%90-%EB%8D%B0%EB%AF%B8%EC%8A%A4-%ED%97%88%EC%82%AC%EB%B9%84%EC%8A%A4-%EB%AF%B8%EA%B5%AD/",
       "sent_at": "2026-12-11T16:59:22.502579+00:00",
       "title": "구글 딥마인드 창업자 데미스 허사비스, 미국 주도 AI 감시기구 구상으로 POLITICO 28 선정"
-    },
-    "92f41ea875c740963d084153b0c2ed6dcc483ce85ce05a09e4b4cea27c2b422d": {
-      "google_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZTmhSQ2JaV3dod1hDUGxBd2M0ZndvYUV5eHYzM1lQSUJ0LTJZcDNrMGZNYi0xbjlRWVota3Q5OTdFYVRadUJXaVI0QWZTUUxUcW04UQ?oc=5",
-      "published_at": "2026-12-04T07:11:00+00:00",
-      "real_link": "https://www.etoday.co.kr/news/view/2657125",
-      "sent_at": "2026-12-04T07:31:13.731093+00:00",
-      "title": "\"고점보다 32% 뚝·PBR 1배\"…녹십자 '알리글로' 질주, 잠든 주가 깨울까"
     },
     "9653c63acce48eb0744b68eaf046adf25fd2f9e1fbca114b830abc37e600bd4a": {
       "google_link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iemwtUHVVTGNCSVJPVjY5UEowWDNVVFktTjRQZjBHeWZmQUgzQXJMclhXUFNSemtWOGgtZjhtTlZNN1hza2NtR3ExYXJMQVhBaDdfaFlVZktzZlJiUU1LT24wT0U3UFlpQXhRMVNQYw?oc=5",
@@ -547,6 +540,13 @@
       "sent_at": "2026-12-17T06:26:53.757160+00:00",
       "title": "이재현 CJ 회장, 글로벌 성장전략 공개…M&A·AI 투자 확대"
     },
+    "beaa36bbf0072821c472114eeaf53740b2c917fee3776b9fce1e9c397168451d": {
+      "google_link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE05b1FIcUZXTTdJTnJJNExGU1EwUnNCSHJnak5yQ0t3MVMwNWNXUDk5Q0RINWpYWkN5OXZyT1MyNWRxcjFIY3NLUWVLVVRnSUx1bkhjUWY3S28?oc=5",
+      "published_at": "2026-12-18T13:55:24+00:00",
+      "real_link": "https://www.blockmedia.co.kr/archives/1181229",
+      "sent_at": "2026-12-18T14:02:29.760471+00:00",
+      "title": "OKX, 유럽 거래량 22배⋯선물 출시 효과"
+    },
     "c44ec711b7f1285a9373c604a38dee584bff998f7e9a6598c5ecc825c7a8a584": {
       "google_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LYXpCcWpUTFRxZHpidm9FTnVrbkJIYkxQUGhUT1RNS3djWmo4cGpEMDE3WnNpaGpadVl3X2RIWEQ1ekRsRFdTQ2FibnBIY2JTUUM5c2NMbURBMm1VVHNMWFAzTXNXY2tFUFJpYTV4d24?oc=5",
       "published_at": "2026-12-07T23:16:00+00:00",
@@ -582,6 +582,13 @@
       "sent_at": "2026-12-11T01:27:43.943465+00:00",
       "title": "UBS \"美 국채 금리, 정점 찍은 듯\""
     },
+    "d09c4de4388a9ace00260ce94d048b8f82cc6700ab4143636dc11b326c602012": {
+      "google_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mcGFtZTJvaGF2RjBKZmJXMFlyZTlQM0FJNUNrS2dabGFneWNFekxmVGVnbUc1UTZheV9IQkYtYVhLYWVMMlU0cFZETTFmV3VVTTVkZFh4bS1oa1ZzV20ta3poY1pTOWZqMTFOYzQ5YW5BOXM?oc=5",
+      "published_at": "2026-12-18T13:54:06+00:00",
+      "real_link": "https://www.datatooza.com/article/20261218225406782052ef316fa0_80",
+      "sent_at": "2026-12-18T14:02:26.717227+00:00",
+      "title": "뉴스 코퍼레이션, 126만 달러 규모 자사주 추가 매입"
+    },
     "d0bd39798c449280e8afc0c6995e952c5e07b0ad60eafda3603741c146b7f392": {
       "google_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vUW5sTjc3RVN6MkFsZHdrdWEySEp2bTFGNlk2dVpfRFN2SENUSmw2R3R1dGpLU3dsbTJwZGJlSmpPX1FqOC00MElTRFJ2Vzc3aXE4MnpxMzQ3YzhKZUQ1RldvWWxENko2T0xMWXQydUjSAXRBVV95cUxNTkhfVnBVUDAzemFIeng1QzJiREg5aGQtQVQxc1E0TWRwQzJibWV0TGYwVk9DLVhvYVZEM0xnM1JENU5XREhuU19uUWZ3dXlmS18wTEEybWlzZUNZVF8xODhRQjRiM0ZhclljcmkxbVBRRkNIMw?oc=5",
       "published_at": "2026-12-09T04:45:56+00:00",
@@ -602,13 +609,6 @@
       "real_link": "https://www.yonhapnewstv.co.kr/news/AKR20261218072243RFB",
       "sent_at": "2026-12-17T22:28:54.291026+00:00",
       "title": "마이크론 366%↑ 역대 최대 실적 발표…\"내년 HBM 완판\""
-    },
-    "d52d2b6fcbefaceca91b191d5e2bda5da9bccc0e18e36a4cf9e46b7130e63cad": {
-      "google_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDeTE1UUdNVGhQbVd5T0pmUU5yb2cxNzluOUlwRUFtcF9CMkJnLXdUbW9INFg4VmpreTdxRUhrcm5SWDg2UzQ4MUs5UlZ6b3lZY0w3VEFIc0VQSWvSAWBBVV95cUxNZ2ZTRTN6TGdPRWRKS3YxSnRlR1dNVDdYVmxEUnBCWXRreVdoQldlNHpycl95V05VY3JqZTl0aElxM2JDMWZLM2NzXzFXbEllM2FhaERyb2MybzZBaFFhelk?oc=5",
-      "published_at": "2026-12-04T07:15:20+00:00",
-      "real_link": "https://www.yna.co.kr/view/AKR20261204130200002",
-      "sent_at": "2026-12-04T07:31:11.364589+00:00",
-      "title": "씨티 \"원/달러 환율 1,270원까지 하락할 것\""
     },
     "d741af2def7dda2c56d8d782c9225544cdc83650f6e594510466c28520982872": {
       "google_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jVnY3MXZodEFpZ3RORGlOTzR4M0toU2pSQ0pEclJOTTZGQnBhQ3Y4cDhvWmk5S1ZzYTJzS1VNVVlrY20wVFBUbnBWdDJlSVJmTWIyVkxUb3hxaDdSdTFZZWVTdG4tTjJTekszRmFZT3hnTnM?oc=5",
@@ -826,6 +826,11 @@
       "real_link": "https://www.vegannews.co.kr/news/article.html?no=419454",
       "updated_at": "2026-12-09T18:54:12.202261+00:00"
     },
+    "29d2d9ff2bf521c9a96290b84c594c85a0f2623109cf3ccc9b4aaa391b9d787b": {
+      "google_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03dmtfQi02eVB4M0N4X1YtTTY4NnN6blZlaDNGS1hlbXBIcVRPbWRIbUV2TkY1aV9JOXhuS1hVR0lyVlc3TEZyd1Nmdnh1NkhYX2N0YmZuWlFXel83NU1MeUNIQUt1UWc1bmZIR2xn?oc=5",
+      "real_link": "https://www.newstown.co.kr/news/articleView.html?idxno=726168",
+      "updated_at": "2026-12-18T14:02:27.718155+00:00"
+    },
     "2c9ef7ed889d76aea25515ebe220c70408eb563f735bb91d88ef09cc71593af6": {
       "google_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zTV9sd3FvRmxheV80QVA4ckt1b0NGMEluczR1c3BrRk9tVjh3TXFVZGV1WkYzZXlVbUpzS0lseF9oMlh4RDN4TF91VWlWdGlLLXZRMGpYZktUQUp3bjhDUWZaTzZwS2h0RlE5dA?oc=5",
       "real_link": "https://www.ihopenews.com/news/articleView.html?idxno=258289",
@@ -890,11 +895,6 @@
       "google_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aTUJpc0xhMDJCejB1VTNJbWNRMHN0bVZHb0pzVXFDcHNRZDk3WVdkNGlUNUpKTG1VMzNTQlhEWFlOVzZsbmVfNTVFdXgzWXFDYnJJZUdUYnZfcnVxUTB2RFlCbjF4NDJZUm1UVw?oc=5",
       "real_link": "https://www.joongdo.co.kr/web/view.php?key=20261216010005773",
       "updated_at": "2026-12-16T07:30:39.737123+00:00"
-    },
-    "4bc1aca2de3dbb690e2475f9aebc20285f25024efef3c64d0b4f4aa368fa4292": {
-      "google_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xS2lwX0E0NGlBMVBWRWl4bnVkeDhCdnRObUlHOG5WT2pWOHRWUWJ2b3QxNjh5OEk4R2xveVBhYUE5Z1BWTnNtb21nanhjYURFcW5XMzh1UlBoQQ?oc=5",
-      "real_link": "https://www.fnnews.com/news/202612041625244800",
-      "updated_at": "2026-12-04T07:31:11.939206+00:00"
     },
     "4f622abb727b2aec724609ea03d7a7f928bcaf00608fd44acb769467a3bb1d40": {
       "google_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHUlkwSTMzV2VFdkFXc3VGQXlOaXRndnEwUlVPcTU5dk02ZnJSdW5Mek5uOWNoVmlCeE1HbDV4X0VzSE9tSnU1Y3I4bk13MnRoNW9QemdSUFNYNU1h?oc=5",
@@ -995,11 +995,6 @@
       "google_link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxONjFhWHRUVWU2N1hYX0RvNGViQ29lQTlpUDR0M05LcWRzX1RsWGNVWV9DVGdRRktzMGhoamZNYzNDN1J6RnNJSU9VTWZMVHFpclo5SUh3NUl3dmNQXzcwUWI0T2RaZ0JIUEh1b081aXoxZzg0NmgyOEtZV2JmTnNaZ09jNWstdXl5Y1ZEci1FVzlULWJQdS1EWEZrU240eWFOLWYwbHVtOE9mcVcwVWtNU1ZUeEdnQ25oc2ZNVGFSOGpSejZtNzRHOUFlenp5U3BWSS1OSzY0d29GVl9rRmlQZXFsSGg0VWVOVnEydWJldFN3S0xsd2dvbVFuakxTbEJaTXN2QWU3czJIaV9hcUNQbVNvdnJzRmNLSTNWTGl0TC0yaHNSZ0NERW9rZjROcXBfQnVlM3lYdGJPX1JGU280?oc=5",
       "real_link": "https://ko.martincid.com/technology-ko/tech-ai-ko/%EA%B5%AC%EA%B8%80-%EB%94%A5%EB%A7%88%EC%9D%B8%EB%93%9C-%EC%B0%BD%EC%97%85%EC%9E%90-%EB%8D%B0%EB%AF%B8%EC%8A%A4-%ED%97%88%EC%82%AC%EB%B9%84%EC%8A%A4-%EB%AF%B8%EA%B5%AD/",
       "updated_at": "2026-12-11T16:59:21.941686+00:00"
-    },
-    "92f41ea875c740963d084153b0c2ed6dcc483ce85ce05a09e4b4cea27c2b422d": {
-      "google_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZTmhSQ2JaV3dod1hDUGxBd2M0ZndvYUV5eHYzM1lQSUJ0LTJZcDNrMGZNYi0xbjlRWVota3Q5OTdFYVRadUJXaVI0QWZTUUxUcW04UQ?oc=5",
-      "real_link": "https://www.etoday.co.kr/news/view/2657125",
-      "updated_at": "2026-12-04T07:31:13.185700+00:00"
     },
     "9653c63acce48eb0744b68eaf046adf25fd2f9e1fbca114b830abc37e600bd4a": {
       "google_link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iemwtUHVVTGNCSVJPVjY5UEowWDNVVFktTjRQZjBHeWZmQUgzQXJMclhXUFNSemtWOGgtZjhtTlZNN1hza2NtR3ExYXJMQVhBaDdfaFlVZktzZlJiUU1LT24wT0U3UFlpQXhRMVNQYw?oc=5",
@@ -1121,6 +1116,11 @@
       "real_link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369133",
       "updated_at": "2026-12-17T06:26:52.959754+00:00"
     },
+    "beaa36bbf0072821c472114eeaf53740b2c917fee3776b9fce1e9c397168451d": {
+      "google_link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE05b1FIcUZXTTdJTnJJNExGU1EwUnNCSHJnak5yQ0t3MVMwNWNXUDk5Q0RINWpYWkN5OXZyT1MyNWRxcjFIY3NLUWVLVVRnSUx1bkhjUWY3S28?oc=5",
+      "real_link": "https://www.blockmedia.co.kr/archives/1181229",
+      "updated_at": "2026-12-18T14:02:29.046180+00:00"
+    },
     "c44ec711b7f1285a9373c604a38dee584bff998f7e9a6598c5ecc825c7a8a584": {
       "google_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LYXpCcWpUTFRxZHpidm9FTnVrbkJIYkxQUGhUT1RNS3djWmo4cGpEMDE3WnNpaGpadVl3X2RIWEQ1ekRsRFdTQ2FibnBIY2JTUUM5c2NMbURBMm1VVHNMWFAzTXNXY2tFUFJpYTV4d24?oc=5",
       "real_link": "https://kr.investing.com/news/stock-market-news/article-2202101",
@@ -1146,6 +1146,11 @@
       "real_link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449139",
       "updated_at": "2026-12-11T01:27:43.274237+00:00"
     },
+    "d09c4de4388a9ace00260ce94d048b8f82cc6700ab4143636dc11b326c602012": {
+      "google_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mcGFtZTJvaGF2RjBKZmJXMFlyZTlQM0FJNUNrS2dabGFneWNFekxmVGVnbUc1UTZheV9IQkYtYVhLYWVMMlU0cFZETTFmV3VVTTVkZFh4bS1oa1ZzV20ta3poY1pTOWZqMTFOYzQ5YW5BOXM?oc=5",
+      "real_link": "https://www.datatooza.com/article/20261218225406782052ef316fa0_80",
+      "updated_at": "2026-12-18T14:02:26.063221+00:00"
+    },
     "d0bd39798c449280e8afc0c6995e952c5e07b0ad60eafda3603741c146b7f392": {
       "google_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vUW5sTjc3RVN6MkFsZHdrdWEySEp2bTFGNlk2dVpfRFN2SENUSmw2R3R1dGpLU3dsbTJwZGJlSmpPX1FqOC00MElTRFJ2Vzc3aXE4MnpxMzQ3YzhKZUQ1RldvWWxENko2T0xMWXQydUjSAXRBVV95cUxNTkhfVnBVUDAzemFIeng1QzJiREg5aGQtQVQxc1E0TWRwQzJibWV0TGYwVk9DLVhvYVZEM0xnM1JENU5XREhuU19uUWZ3dXlmS18wTEEybWlzZUNZVF8xODhRQjRiM0ZhclljcmkxbVBRRkNIMw?oc=5",
       "real_link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448772",
@@ -1160,11 +1165,6 @@
       "google_link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qYU1JSEdpaDJITU1wcTRDZ3pGb2lJalJxcVZPLTh4UVp0UHBZWHphbGgxMVc5Qzl0dnlaWjBmZzJ0RjFFUXFZWlBQdi12ZW1YQzA5ZlRNaWR1V1hWX05oeC1HQm1hZms?oc=5",
       "real_link": "https://www.yonhapnewstv.co.kr/news/AKR20261218072243RFB",
       "updated_at": "2026-12-17T22:28:53.633298+00:00"
-    },
-    "d52d2b6fcbefaceca91b191d5e2bda5da9bccc0e18e36a4cf9e46b7130e63cad": {
-      "google_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDeTE1UUdNVGhQbVd5T0pmUU5yb2cxNzluOUlwRUFtcF9CMkJnLXdUbW9INFg4VmpreTdxRUhrcm5SWDg2UzQ4MUs5UlZ6b3lZY0w3VEFIc0VQSWvSAWBBVV95cUxNZ2ZTRTN6TGdPRWRKS3YxSnRlR1dNVDdYVmxEUnBCWXRreVdoQldlNHpycl95V05VY3JqZTl0aElxM2JDMWZLM2NzXzFXbEllM2FhaERyb2MybzZBaFFhelk?oc=5",
-      "real_link": "https://www.yna.co.kr/view/AKR20261204130200002",
-      "updated_at": "2026-12-04T07:31:10.824348+00:00"
     },
     "d741af2def7dda2c56d8d782c9225544cdc83650f6e594510466c28520982872": {
       "google_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jVnY3MXZodEFpZ3RORGlOTzR4M0toU2pSQ0pEclJOTTZGQnBhQ3Y4cDhvWmk5S1ZzYTJzS1VNVVlrY20wVFBUbnBWdDJlSVJmTWIyVkxUb3hxaDdSdTFZZWVTdG4tTjJTekszRmFZT3hnTnM?oc=5",
