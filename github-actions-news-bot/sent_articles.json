@@ -1,6 +1,13 @@
 {
   "failed": {},
   "sent": {
+    "054b73ec19455ddc20fa78d8ae5b55c8c5475ad1f77e6a002d5cd5b36c820480": {
+      "google_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAweXBubDc1TXUyaElqQlZFMkQydnJmc0JIckRaOEdLTDNORUhJM1k4TndqVEFhMlpLLWlPMzZmNnpFeU8wNmhYVzZDT2JUVXJ5UVdHTDlCMHZvSy1jZHZpSUxuNE9ZazlY0gFuQVVfeXFMTVBUZjVXcWRWdi1ZVFZkamQzZFR6V0RpdXptQ0xYaHB6czIwZEEwMGJVQ3c2N0NXMlptWWVwNFR3WEVsNnRoV0M5b3RiY19WMFdOMUpVOGtCTUx0RGp0SkZrUnEzQkRSQU5wVklRbmc?oc=5",
+      "published_at": "2026-12-24T01:39:20+00:00",
+      "real_link": "https://www.mt.co.kr/world/2026/12/24/2026122410183168490",
+      "sent_at": "2026-12-24T01:59:25.513696+00:00",
+      "title": "\"美 내년 1분기 이후 금리 인하…2년물 국채 금리 1%P 이상 급락\""
+    },
     "061fac406e1171a103b6110617bbb481f7c76acf9878b441df4eb5f369533965": {
       "google_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUExIaDRlVEFBaTFKTUxma21va3V4RC1FZzgyempjMWlxR04yTmhEWWlSa2lqYjNZd0tXVTFZd3lYR3dxd1JBa3RrRklNWnlrTmIzUHdDV2p6ZjBkQXM3VDhzaV9ydVg3aDczT0ZLZWx1QzJKN1ZQRUtqdlBYNDZXZQ?oc=5",
       "published_at": "2026-12-18T18:31:15+00:00",
@@ -98,6 +105,13 @@
       "real_link": "https://www.dailypharm.com/user/news/346014",
       "sent_at": "2026-12-22T22:44:10.444608+00:00",
       "title": "[기자평] 제약·바이오 공모 철회 행렬이 남긴 숙제"
+    },
+    "17e08daa07c593b4177bffbc29025bd8e83a35b316e2bc98a22205aa528302d0": {
+      "google_link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Zd2tTWWR1cUJEVEVpbW80Qnl0NXo5QVlSX3dqdVBMVmJpb21HLVBEQkFrbm1EMk1yZUtWQmxOalljQUxxY1dxaHN2RXZVZnpMWE51SDJENldBVkxkdVd5YWN5LVZpeHprd1RSal90UThwdw?oc=5",
+      "published_at": "2026-12-24T01:38:53+00:00",
+      "real_link": "https://www.discoverynews.kr/news/articleView.html?idxno=1110784",
+      "sent_at": "2026-12-24T01:59:27.780616+00:00",
+      "title": "제논, 24일 코스닥 시장 신규 상장… 공모가 8,000원·시가총액 약 1,112억 원"
     },
     "180964cf44daa7f568e59ae02716de428f384674bbe0f6f0151e12d302fde771": {
       "google_link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU0Z2SzNkRGNjLVFWS3UyaGQ3a1dPR1Zrb1pZQ3lQbDkwZ0JkWnB1aUdnRUdFWTZuUEQyM0FOb2s5S011Y0E2Q3ZMaGtUeEIwT1NwLUhwTU1aYk14UHZoNndXanFBR0tuREhBbXJmVnc0WFR4d25EczRoVmJhM01pRFRUeU8?oc=5",
@@ -315,6 +329,13 @@
       "real_link": "https://www.moneytoring.ai/stock/068330/signal/FN-05-KR068330-20261223062233",
       "sent_at": "2026-12-23T09:42:50.216835+00:00",
       "title": "AI가 챙겨주는 투자루틴, 머니터링"
+    },
+    "614e9a7a1645fff8bdc3ef816b525b1fc600a685c24dfa7708209bd5d9bd3eac": {
+      "google_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0SzRLUzVtZ1FzS0VOWnlhWFZpajhSaVQ5R0VsaDFVX1BGODJxdzhMdktlY29oUW9OQ0xDWlBDZklReU5lSkh2U3hOT2lCb251dEgtaFh3?oc=5",
+      "published_at": "2026-12-24T01:57:10+00:00",
+      "real_link": "https://zdnet.co.kr/view/?no=20261224105659",
+      "sent_at": "2026-12-24T01:59:26.603563+00:00",
+      "title": "코스닥 입성한 제논, AI 플랫폼 확대·수익성 강화 속도"
     },
     "626df4e3149bfe79e9a5ea668e968fccb0b9b15782041b02388a6c0fc89f30e0": {
       "google_link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uUm9ad2NuUjZSOHpfS0cyM3lxZFhPa2RCeVFxYkszb1pYVkxxUThDenBOeHBubXp4YjZMcjM3VDNlNk9nLTJkSlgzdWJlUWlBZTBGeXpuTjg?oc=5",
@@ -694,6 +715,13 @@
       "sent_at": "2026-12-11T01:27:46.739743+00:00",
       "title": "삼전닉스 시총 장중 100조 증발…반도체 수출 244% 늘었는데 이달 상승분 다 반납"
     },
+    "ca02f93390fa1489ce8e71c8443a5c7ba69cb4fc497cc9278e15b45ed182f01d": {
+      "google_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzd0RSdlF1b2NoYlJSSW5ZUjViVl90dndRNUFOdHdfLVp0dkk4TTd6bVZvemRHVHo0aVpLdVNQSHdPMXJLdTVnTXlneW4weFpkUUVva0JPbFdCUQ?oc=5",
+      "published_at": "2026-12-24T01:53:33+00:00",
+      "real_link": "https://www.fnnews.com/news/202612240957399848",
+      "sent_at": "2026-12-24T01:59:24.370315+00:00",
+      "title": "美日 담배 업계, '다비도프' 노린 英 M&A에 51조원 제안"
+    },
     "cbde7cc41135ae17ec5f15a301c17fe8f3a6243581db1dca35112e097337a8c4": {
       "google_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42Rkpoc01nUVlBY3hINlBCTG8zcy1PUU1SeXhPbFFBMm82aGtfMkpjTFpqSVlHaURQYXJXZlh4YnR3UzlWV08zZHRTN0lkWGFRanBhdUhEQWRmUQ?oc=5",
       "published_at": "2026-12-16T07:28:12+00:00",
@@ -878,6 +906,11 @@
     }
   },
   "url_cache": {
+    "054b73ec19455ddc20fa78d8ae5b55c8c5475ad1f77e6a002d5cd5b36c820480": {
+      "google_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAweXBubDc1TXUyaElqQlZFMkQydnJmc0JIckRaOEdLTDNORUhJM1k4TndqVEFhMlpLLWlPMzZmNnpFeU8wNmhYVzZDT2JUVXJ5UVdHTDlCMHZvSy1jZHZpSUxuNE9ZazlY0gFuQVVfeXFMTVBUZjVXcWRWdi1ZVFZkamQzZFR6V0RpdXptQ0xYaHB6czIwZEEwMGJVQ3c2N0NXMlptWWVwNFR3WEVsNnRoV0M5b3RiY19WMFdOMUpVOGtCTUx0RGp0SkZrUnEzQkRSQU5wVklRbmc?oc=5",
+      "real_link": "https://www.mt.co.kr/world/2026/12/24/2026122410183168490",
+      "updated_at": "2026-12-24T01:59:24.991772+00:00"
+    },
     "061fac406e1171a103b6110617bbb481f7c76acf9878b441df4eb5f369533965": {
       "google_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUExIaDRlVEFBaTFKTUxma21va3V4RC1FZzgyempjMWlxR04yTmhEWWlSa2lqYjNZd0tXVTFZd3lYR3dxd1JBa3RrRklNWnlrTmIzUHdDV2p6ZjBkQXM3VDhzaV9ydVg3aDczT0ZLZWx1QzJKN1ZQRUtqdlBYNDZXZQ?oc=5",
       "real_link": "https://www.edaily.co.kr/News/Read?newsId=01154566645680160&mediaCodeNo=257",
@@ -947,6 +980,11 @@
       "google_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YSjlHRXBJZ2pVekp6WXF4bUZDVTNoV2t2VlYxRzdsTFBUUDdzT183WFhSTjRIeVZfTV84YWRLYW9ORWtsWW85QUFTTnlJX0tzcU0yajF3?oc=5",
       "real_link": "https://www.dailypharm.com/user/news/346014",
       "updated_at": "2026-12-22T22:44:09.737213+00:00"
+    },
+    "17e08daa07c593b4177bffbc29025bd8e83a35b316e2bc98a22205aa528302d0": {
+      "google_link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Zd2tTWWR1cUJEVEVpbW80Qnl0NXo5QVlSX3dqdVBMVmJpb21HLVBEQkFrbm1EMk1yZUtWQmxOalljQUxxY1dxaHN2RXZVZnpMWE51SDJENldBVkxkdVd5YWN5LVZpeHprd1RSal90UThwdw?oc=5",
+      "real_link": "https://www.discoverynews.kr/news/articleView.html?idxno=1110784",
+      "updated_at": "2026-12-24T01:59:27.257302+00:00"
     },
     "180964cf44daa7f568e59ae02716de428f384674bbe0f6f0151e12d302fde771": {
       "google_link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU0Z2SzNkRGNjLVFWS3UyaGQ3a1dPR1Zrb1pZQ3lQbDkwZ0JkWnB1aUdnRUdFWTZuUEQyM0FOb2s5S011Y0E2Q3ZMaGtUeEIwT1NwLUhwTU1aYk14UHZoNndXanFBR0tuREhBbXJmVnc0WFR4d25EczRoVmJhM01pRFRUeU8?oc=5",
@@ -1102,6 +1140,11 @@
       "google_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQemxZVlBXVEtabW8wMGxKWkhSSWgyTmk0eHdMTlkzMW9iM0QxMEk1S2lJMUdjNjM3aTZ4bXA3eE42ZGJiTjZaQmV3Wlg4cTlnTkJKcUpsVGEwM2NWN0NkazJPSXpqZ2pNNmJfcEUwZjcxTHFndko3eldSXzY1NFRvSDRn?oc=5",
       "real_link": "https://www.moneytoring.ai/stock/068330/signal/FN-05-KR068330-20261223062233",
       "updated_at": "2026-12-23T09:42:49.474391+00:00"
+    },
+    "614e9a7a1645fff8bdc3ef816b525b1fc600a685c24dfa7708209bd5d9bd3eac": {
+      "google_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0SzRLUzVtZ1FzS0VOWnlhWFZpajhSaVQ5R0VsaDFVX1BGODJxdzhMdktlY29oUW9OQ0xDWlBDZklReU5lSkh2U3hOT2lCb251dEgtaFh3?oc=5",
+      "real_link": "https://zdnet.co.kr/view/?no=20261224105659",
+      "updated_at": "2026-12-24T01:59:26.060875+00:00"
     },
     "626df4e3149bfe79e9a5ea668e968fccb0b9b15782041b02388a6c0fc89f30e0": {
       "google_link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uUm9ad2NuUjZSOHpfS0cyM3lxZFhPa2RCeVFxYkszb1pYVkxxUThDenBOeHBubXp4YjZMcjM3VDNlNk9nLTJkSlgzdWJlUWlBZTBGeXpuTjg?oc=5",
@@ -1372,6 +1415,11 @@
       "google_link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GNE9NS2lOV1lrSTRhSlJjdE5DZ3laSXJhcWEta3VHaDAxUE50V29kako2TmdTVmVkRTBQZ0hyMHM2c3dVbUItek1tdkpVX3cyeFE?oc=5",
       "real_link": "https://stock.mk.co.kr/news/view/1215641",
       "updated_at": "2026-12-11T01:27:46.059880+00:00"
+    },
+    "ca02f93390fa1489ce8e71c8443a5c7ba69cb4fc497cc9278e15b45ed182f01d": {
+      "google_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzd0RSdlF1b2NoYlJSSW5ZUjViVl90dndRNUFOdHdfLVp0dkk4TTd6bVZvemRHVHo0aVpLdVNQSHdPMXJLdTVnTXlneW4weFpkUUVva0JPbFdCUQ?oc=5",
+      "real_link": "https://www.fnnews.com/news/202612240957399848",
+      "updated_at": "2026-12-24T01:59:23.804321+00:00"
     },
     "cbde7cc41135ae17ec5f15a301c17fe8f3a6243581db1dca35112e097337a8c4": {
       "google_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42Rkpoc01nUVlBY3hINlBCTG8zcy1PUU1SeXhPbFFBMm82aGtfMkpjTFpqSVlHaURQYXJXZlh4YnR3UzlWV08zZHRTN0lkWGFRanBhdUhEQWRmUQ?oc=5",
