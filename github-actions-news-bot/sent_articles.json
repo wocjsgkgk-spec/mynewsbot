@@ -1,6 +1,13 @@
 {
   "failed": {},
   "sent": {
+    "0315839b7d288304f88a2faac7f69c95aded6254445cad62fe920e856508d0b5": {
+      "google_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0aXRpaUJKX3oyOXdDaXVVRGlCeTVPclNZeVpJZ2NFajFRcXNLYjlvMGhoRUVLVkpKTlVWMlJwOEZBZFJYN2tGSnhyeGU0Z1RrMjdzT2UxMWFudw?oc=5",
+      "published_at": "2026-12-26T18:27:21+00:00",
+      "real_link": "https://yozm.wishket.com/magazine/detail/4125/",
+      "sent_at": "2026-12-26T18:27:47.151107+00:00",
+      "title": "FDE 해커톤 대상 수상자가 구현보다 먼저 한 일"
+    },
     "054b73ec19455ddc20fa78d8ae5b55c8c5475ad1f77e6a002d5cd5b36c820480": {
       "google_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAweXBubDc1TXUyaElqQlZFMkQydnJmc0JIckRaOEdLTDNORUhJM1k4TndqVEFhMlpLLWlPMzZmNnpFeU8wNmhYVzZDT2JUVXJ5UVdHTDlCMHZvSy1jZHZpSUxuNE9ZazlY0gFuQVVfeXFMTVBUZjVXcWRWdi1ZVFZkamQzZFR6V0RpdXptQ0xYaHB6czIwZEEwMGJVQ3c2N0NXMlptWWVwNFR3WEVsNnRoV0M5b3RiY19WMFdOMUpVOGtCTUx0RGp0SkZrUnEzQkRSQU5wVklRbmc?oc=5",
       "published_at": "2026-12-24T01:39:20+00:00",
@@ -1004,6 +1011,11 @@
     }
   },
   "url_cache": {
+    "0315839b7d288304f88a2faac7f69c95aded6254445cad62fe920e856508d0b5": {
+      "google_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0aXRpaUJKX3oyOXdDaXVVRGlCeTVPclNZeVpJZ2NFajFRcXNLYjlvMGhoRUVLVkpKTlVWMlJwOEZBZFJYN2tGSnhyeGU0Z1RrMjdzT2UxMWFudw?oc=5",
+      "real_link": "https://yozm.wishket.com/magazine/detail/4125/",
+      "updated_at": "2026-12-26T18:27:46.412338+00:00"
+    },
     "054b73ec19455ddc20fa78d8ae5b55c8c5475ad1f77e6a002d5cd5b36c820480": {
       "google_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAweXBubDc1TXUyaElqQlZFMkQydnJmc0JIckRaOEdLTDNORUhJM1k4TndqVEFhMlpLLWlPMzZmNnpFeU8wNmhYVzZDT2JUVXJ5UVdHTDlCMHZvSy1jZHZpSUxuNE9ZazlY0gFuQVVfeXFMTVBUZjVXcWRWdi1ZVFZkamQzZFR6V0RpdXptQ0xYaHB6czIwZEEwMGJVQ3c2N0NXMlptWWVwNFR3WEVsNnRoV0M5b3RiY19WMFdOMUpVOGtCTUx0RGp0SkZrUnEzQkRSQU5wVklRbmc?oc=5",
       "real_link": "https://www.mt.co.kr/world/2026/12/24/2026122410183168490",
