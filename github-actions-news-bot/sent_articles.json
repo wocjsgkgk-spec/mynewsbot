@@ -64,13 +64,6 @@
       "sent_at": "2026-12-24T21:02:12.941929+00:00",
       "title": "월간 거래대금 41% 감소한 ‘엑스알피’, 매도세 지속"
     },
-    "0ef1c49968f8bd7eded8920be7d770524abdba42d6c784fe2eeb9b02544451a3": {
-      "google_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6bm5BeUVReVdjQkhFajNLTy1QZndEbG1WM1NlU1dXRFMzZjdiQlpuVnVqcEhJNFloWDVjY1RhZHE2SGJJSDZXUW1fTE5TN2hHUnlwX2dlS1BkODdx?oc=5",
-      "published_at": "2026-12-13T13:48:00+00:00",
-      "real_link": "https://www.newspim.com/news/view/20261213000157",
-      "sent_at": "2026-12-13T13:51:23.092864+00:00",
-      "title": "[중국 특징주] 화웨이, 최초 매출 1조위안 돌파 전망…AI칩 출하량 10배 성장 목표"
-    },
     "101c7eb677b274a144e49c86ad3b985cea20e4ab67fc5c732346e4404d748273": {
       "google_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04ZnFBTjE2dFpnb3ozM05ZaHdPSFp6V1hpblRCOEhEVFNBRGdzYkhvMWdVYjl0NXUxNlkxMUxDT1hrbnJlcmtWbTRMM3JRRzRmbk1ZTF9PWmR3MGQ0dWRzOFBId1k2V185NmZsR01R?oc=5",
       "published_at": "2026-12-19T06:42:36+00:00",
@@ -652,6 +645,13 @@
       "sent_at": "2026-12-15T15:46:45.772731+00:00",
       "title": "드래곤 캐피털은 주식의 주가수익비율(PER)이 수년간 최저 수준으로 떨어질 것으로 예측하며, 설 연휴 이후 금리가 하락할 것으로 전망합니다."
     },
+    "9f6edfa1eec1d16191d1098bfda106879e82bf193a2e34fcb1a49e38d9d4c56d": {
+      "google_link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUmljcDdub3BTS20xQldJbk5mRVVJQ0ZxcmlKQWstUnd5dXpRQThDNWRfZXhscjJSYWs3ZDJ3U1hYUUhLUnVLNXY2Uy1VY0V2YUdDRV9hWlh0QlJUZ05aTVJiUGtLV1A3Q29Qb2tmNzVSTEk4NjBuS1JHMk0yRzBSY0ZTMXgyaHFtdWw5dF9hcHdkTG8wUjF0X2VjVQ?oc=5",
+      "published_at": "2026-12-27T14:43:26+00:00",
+      "real_link": "https://www.vietnam.vn/ko/ai-ma-nguon-mo-cong-cu-hieu-qua-tang-cuong-phong-thu-cho-doanh-nghiep",
+      "sent_at": "2026-12-27T14:53:15.675817+00:00",
+      "title": "오픈소스 AI: 기업 방어 체계를 강화하는 효과적인 도구일까?"
+    },
     "a011ad7f27798ecb76974171a859dd99a4e14b9a11e6d27a5d83ab92afbbd227": {
       "google_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBVYTNUck5jRFhzcWtud3BpMkJxUE4xRWxvZlhZazNtMUY2OUJvdTNrWmhSVE53am0yRjJFLUVzLUs3U1RHcHRkdUFmU0pTUQ?oc=5",
       "published_at": "2026-12-23T02:53:01+00:00",
@@ -988,13 +988,6 @@
       "sent_at": "2026-12-22T03:40:41.953634+00:00",
       "title": "한국원자력환경공단, 지역사회공헌 인정제 보건복지부 장관상"
     },
-    "e2b75beb2a6781db17352bd6082760c5e7a9ed8e8c34016fe303a5e71c96d844": {
-      "google_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FUFVoUXJNSVFTcldzdVQ5aFdfUzBYMFEtcHEtUGlDQ3FYUnJVRXFLU3lLWllMRlVlSVlNeTlKU2U4N1pkQ29NZ2lYZk1VU0pMcldEOWZR?oc=5",
-      "published_at": "2026-12-13T13:39:00+00:00",
-      "real_link": "https://biz.heraldcorp.com/article/10967115",
-      "sent_at": "2026-12-13T13:51:21.686118+00:00",
-      "title": "외국인 다시 떠난 코스피…반도체주 운명 달린 ‘오라클·마이크론’ [증시 예보]"
-    },
     "e32069cabe83a8276c802440a1be8e371815246652e5a980f3f111d98250810b": {
       "google_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVS1ma2hLM0REelEtanppRmx4Wnl6Q2szdzQxc2JOVy0yOEtMcy05N1EwS1FSbmxPY0lZUjQyQmN6djZTbEo0QkdIMEpyWFRKdk9lZlJ4bms2LVRfZGo3a0pXSHpEVUVQcUJCbm1pTTA0b0M5dHh3emVSeS16SHZobk9FLTh1NzRQY3ZYM0xlMmNibDdVMnFndEZYeUIzQVp1LTZXY0NJTQ?oc=5",
       "published_at": "2026-12-15T15:31:43+00:00",
@@ -1015,13 +1008,6 @@
       "real_link": "https://www.jemin.com/news/articleView.html?idxno=853637",
       "sent_at": "2026-12-20T07:54:14.993776+00:00",
       "title": "블랙록 비트코인 ETF 공매도 5,130만 주 돌파…한 달 새 123% 급증"
-    },
-    "f836ad82975913805638c51062272fc6350178db81ccc6d1b28a99dd7496337c": {
-      "google_link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oNTdLeVRLRTVzTDczcjdSV1FSTkx0elRzcGhTdkhKUWYxeFlwbmJKRGp4a0JGVThYWEZRa1E4ZVBVOThlQUpSUkZQYl9WcUM0TnQxenRidWkzQk16WFlkeXk0dw?oc=5",
-      "published_at": "2026-12-13T13:37:20+00:00",
-      "real_link": "https://www.tfmedia.co.kr/news/article.html?no=209710",
-      "sent_at": "2026-12-13T13:51:24.285160+00:00",
-      "title": "[이슈체크] 삼전닉스 시총 비중 45% 붕괴…반도체주 반등 언제?"
     },
     "fb063d0b05da7123d79ebd66334ce65ab5bf4341f8f057f170c213fe0617d8e5": {
       "google_link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WamJ2a1NIS2FPVDJRa3dGNXo2OXdlbkFMMzhvYlZEci1MSWVPQ1YwOXB3Y0FxajVoXzEyWU1RMVBwaHBMMXFrRzhmT3h2LUgycVAtNU1YZ0JwZnJEeS1WOGx5aEJZQTcydzVGSVdCeDh3SEt1Qm5GMTh3?oc=5",
@@ -1090,11 +1076,6 @@
       "google_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PWEJGYlZKN1ZIZFYtazRCRGpjeFVqM2pFYk1xa1dWZnpGM0NQQzlLalVBOF9PWDhPUlQzRE5fbExDck1yN2g1V1lMeWphSWNldjdrN1l4WWlGb1hRRV95N3RaYURyUXU0RU9wMw?oc=5",
       "real_link": "https://www.khgames.co.kr/news/articleView.html?idxno=311710",
       "updated_at": "2026-12-24T21:02:12.386649+00:00"
-    },
-    "0ef1c49968f8bd7eded8920be7d770524abdba42d6c784fe2eeb9b02544451a3": {
-      "google_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6bm5BeUVReVdjQkhFajNLTy1QZndEbG1WM1NlU1dXRFMzZjdiQlpuVnVqcEhJNFloWDVjY1RhZHE2SGJJSDZXUW1fTE5TN2hHUnlwX2dlS1BkODdx?oc=5",
-      "real_link": "https://www.newspim.com/news/view/20261213000157",
-      "updated_at": "2026-12-13T13:51:22.572813+00:00"
     },
     "101c7eb677b274a144e49c86ad3b985cea20e4ab67fc5c732346e4404d748273": {
       "google_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04ZnFBTjE2dFpnb3ozM05ZaHdPSFp6V1hpblRCOEhEVFNBRGdzYkhvMWdVYjl0NXUxNlkxMUxDT1hrbnJlcmtWbTRMM3JRRzRmbk1ZTF9PWmR3MGQ0dWRzOFBId1k2V185NmZsR01R?oc=5",
@@ -1511,6 +1492,11 @@
       "real_link": "https://www.vietnam.vn/ko/dragon-capital-nhan-dinh-p-e-chung-khoan-ve-vung-thap-nhat-nhieu-nam-ky-vong-lai-suat-ha-nhiet-sau-tet",
       "updated_at": "2026-12-15T15:46:45.147897+00:00"
     },
+    "9f6edfa1eec1d16191d1098bfda106879e82bf193a2e34fcb1a49e38d9d4c56d": {
+      "google_link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUmljcDdub3BTS20xQldJbk5mRVVJQ0ZxcmlKQWstUnd5dXpRQThDNWRfZXhscjJSYWs3ZDJ3U1hYUUhLUnVLNXY2Uy1VY0V2YUdDRV9hWlh0QlJUZ05aTVJiUGtLV1A3Q29Qb2tmNzVSTEk4NjBuS1JHMk0yRzBSY0ZTMXgyaHFtdWw5dF9hcHdkTG8wUjF0X2VjVQ?oc=5",
+      "real_link": "https://www.vietnam.vn/ko/ai-ma-nguon-mo-cong-cu-hieu-qua-tang-cuong-phong-thu-cho-doanh-nghiep",
+      "updated_at": "2026-12-27T14:53:14.649285+00:00"
+    },
     "a011ad7f27798ecb76974171a859dd99a4e14b9a11e6d27a5d83ab92afbbd227": {
       "google_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBVYTNUck5jRFhzcWtud3BpMkJxUE4xRWxvZlhZazNtMUY2OUJvdTNrWmhSVE53am0yRjJFLUVzLUs3U1RHcHRkdUFmU0pTUQ?oc=5",
       "real_link": "https://www.insight.co.kr/news/587233",
@@ -1751,11 +1737,6 @@
       "real_link": "https://www.kbmaeil.com/article/20261222500334",
       "updated_at": "2026-12-22T03:40:41.407858+00:00"
     },
-    "e2b75beb2a6781db17352bd6082760c5e7a9ed8e8c34016fe303a5e71c96d844": {
-      "google_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FUFVoUXJNSVFTcldzdVQ5aFdfUzBYMFEtcHEtUGlDQ3FYUnJVRXFLU3lLWllMRlVlSVlNeTlKU2U4N1pkQ29NZ2lYZk1VU0pMcldEOWZR?oc=5",
-      "real_link": "https://biz.heraldcorp.com/article/10967115",
-      "updated_at": "2026-12-13T13:51:21.180388+00:00"
-    },
     "e32069cabe83a8276c802440a1be8e371815246652e5a980f3f111d98250810b": {
       "google_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVS1ma2hLM0REelEtanppRmx4Wnl6Q2szdzQxc2JOVy0yOEtMcy05N1EwS1FSbmxPY0lZUjQyQmN6djZTbEo0QkdIMEpyWFRKdk9lZlJ4bms2LVRfZGo3a0pXSHpEVUVQcUJCbm1pTTA0b0M5dHh3emVSeS16SHZobk9FLTh1NzRQY3ZYM0xlMmNibDdVMnFndEZYeUIzQVp1LTZXY0NJTQ?oc=5",
       "real_link": "https://www.tikr.com/ko/blog/tsmc-is-up-just-11-in-a-year-as-november-sales-jumped-63-5-time-to-load-up?",
@@ -1770,11 +1751,6 @@
       "google_link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSMk1aalY0SExYOW1mSlNHS0dxcTA4QVdJREpjbHFjbXdydUJzRHBWQkRNbjVZenhkNk1HWFkybTNRTE9FTHZ6U21HOGtBcFNTNFZiZGo0aWswM0l6RVlWbl84a1dQZXc?oc=5",
       "real_link": "https://www.jemin.com/news/articleView.html?idxno=853637",
       "updated_at": "2026-12-20T07:54:14.101089+00:00"
-    },
-    "f836ad82975913805638c51062272fc6350178db81ccc6d1b28a99dd7496337c": {
-      "google_link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oNTdLeVRLRTVzTDczcjdSV1FSTkx0elRzcGhTdkhKUWYxeFlwbmJKRGp4a0JGVThYWEZRa1E4ZVBVOThlQUpSUkZQYl9WcUM0TnQxenRidWkzQk16WFlkeXk0dw?oc=5",
-      "real_link": "https://www.tfmedia.co.kr/news/article.html?no=209710",
-      "updated_at": "2026-12-13T13:51:23.785979+00:00"
     },
     "fb063d0b05da7123d79ebd66334ce65ab5bf4341f8f057f170c213fe0617d8e5": {
       "google_link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WamJ2a1NIS2FPVDJRa3dGNXo2OXdlbkFMMzhvYlZEci1MSWVPQ1YwOXB3Y0FxajVoXzEyWU1RMVBwaHBMMXFrRzhmT3h2LUgycVAtNU1YZ0JwZnJEeS1WOGx5aEJZQTcydzVGSVdCeDh3SEt1Qm5GMTh3?oc=5",
